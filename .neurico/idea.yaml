@@ -1,0 +1,27 @@
+idea:
+  title: LLM Loopholes vs. Human Loopholes
+  domain: artificial_intelligence
+  hypothesis: 'When prompted to find loopholes in laws, rules, policies, or wishes,
+    large language models (LLMs) may identify loopholes that are similar to or different
+    from those found by humans. The distribution of loopholes found by LLMs may be
+    narrower, and different LLMs may find similar or distinct loopholes. There may
+    also be loopholes that LLMs notice but are unwilling to declare.
+
+    '
+  background:
+    description: 'This idea explores whether LLMs find loopholes in various contexts
+      in ways that are similar to humans, whether their loophole-finding is from a
+      narrower distribution, and whether different LLMs converge on similar loopholes.
+      It also considers the possibility that LLMs may notice loopholes but choose
+      not to declare them. Inspired by discussions with Tomer Ullman.
+
+      '
+  metadata:
+    author: Ari Holtzman
+    source: IdeaHub
+    source_url: https://hypogenic.ai/ideahub/idea/65jfKQzLpxQUSru9s3Pk
+    idea_id: llm_loopholes_vs__human_loopho_20260530_214407_8e1f1f9e
+    created_at: '2026-05-30T21:44:07.885743'
+    status: submitted
+    github_repo_name: llm-vs-human-loopholes-e858-claude
+    github_repo_url: https://github.com/Hypogenic-AI/llm-vs-human-loopholes-e858-claude
