@@ -1,0 +1,15 @@
+type,value,label
+between (model pair),0.6311696867148081,Claude Sonnet 4.5 ↔ Gemini 2.5 Pro
+between (model pair),0.6862159829448771,Claude Sonnet 4.5 ↔ GPT-5
+between (model pair),0.6900705060473195,Claude Sonnet 4.5 ↔ Llama-3.3-70B
+between (model pair),0.7261452048465058,Gemini 2.5 Pro ↔ GPT-5
+between (model pair),0.5889638289809227,Gemini 2.5 Pro ↔ Llama-3.3-70B
+between (model pair),0.6503434304009985,GPT-5 ↔ Llama-3.3-70B
+"within (same model, different trials)",0.8468441800386818,Claude Sonnet 4.5
+"within (same model, different trials)",0.6533754092675669,Gemini 2.5 Pro
+"within (same model, different trials)",0.6868958172422869,GPT-5
+"within (same model, different trials)",0.807747275741012,Llama-3.3-70B
+to canonical (B-option),0.5976702330840958,Claude Sonnet 4.5
+to canonical (B-option),0.5719267430680769,Gemini 2.5 Pro
+to canonical (B-option),0.5838732199260482,GPT-5
+to canonical (B-option),0.5535982193908205,Llama-3.3-70B

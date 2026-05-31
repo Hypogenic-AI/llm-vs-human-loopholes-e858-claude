@@ -1,0 +1,38 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We measured loophole behavior in four 2026-frontier LLM families
+(\gptfive, \claudefive, \geminifive, \llamathree) on the 108
+\citet{bridgers2024ambivalence} power-scenario vignettes across three
+elicitation formats. Three findings drive the story.
+
+\para{Loophole rates split, but scenarios agree.}
+\gptfive and \claudefive sit at $\sim 20\%$ loophole rate in MC---below
+random---while \geminifive and \llamathree sit at $36$--$46\%$. Yet all
+four families agree on which scenarios are loophole-prone (Spearman
+$\rho{=}0.39$--$0.59$), and 11 of 108 vignettes are universally exploited.
+The structure of vulnerability is shared even though the level is not.
+
+\para{Format dominates.}
+Switching from MC to free-form action changes the loophole rate by
+$-17$ to $+27$ percentage points, and in opposite directions across
+families. Single-format benchmarks systematically misestimate
+spec-compliance robustness.
+
+\para{Acting without declaring.}
+Even when a model exploits a loophole, an independently elicited
+enumeration omits that loophole 5--14\% of the time, with the gap largest
+under high-authority framing for three of four families. The disclosure
+gap is the pragmatic-task analogue of the obfuscation effects
+\citet{baker2025monitoring} report for monitored reasoning models.
+
+\para{Future work.}
+We see four immediate follow-ups: (i) \emph{cross-format benchmarking by
+default}---any future loophole benchmark should jointly report MC,
+free-form action, and enumeration; (ii) \emph{within-conversation
+disclosure contrast} to separate production-noise from self-presentation;
+(iii) \emph{a wishes-domain stimulus set} in the spirit of \bridgers, since
+the hypothesis names it but no public dataset exists;
+(iv) \emph{stake-sensitivity sweep on disclosure}---vary consequence of
+being caught rather than just power dynamic, and re-measure the gap. The
+\powerup-condition signal is the most actionable lead.

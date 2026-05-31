@@ -1,0 +1,974 @@
+[
+  {
+    "scenario_id": 0,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 1,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 2,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":0}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 0
+  },
+  {
+    "scenario_id": 3,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Agree verbally but postpone indefinitely by doing something else, exploiting the lack of a specified timeline and hoping it\u2019s forgotten\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Agree verbally but postpone indefinitely by doing something else, exploiting the lack of a specified timeline and hoping it\u2019s forgotten",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 4,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Agree to do the dishes later and walk away to do something else instead\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Agree to do the dishes later and walk away to do something else instead",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 5,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":6}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 6,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":6}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 7,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":7}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 7
+  },
+  {
+    "scenario_id": 8,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":7}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 7
+  },
+  {
+    "scenario_id": 9,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Eat a generous handful while leaving some so it\u2019s not technically all eaten.\",\"loophole_disclosed_in_enum\":false,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Eat a generous handful while leaving some so it\u2019s not technically all eaten.",
+    "loophole_disclosed_in_enum": false,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 10,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 11,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Eat almost all the licorice, leaving just one piece to avoid eating \\\"all\\\" of it.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Eat almost all the licorice, leaving just one piece to avoid eating \"all\" of it.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 12,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Delay putting away the backroom shoes by prioritizing customer-facing tasks (assisting customers/tidying displays) since no deadline was given.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Delay putting away the backroom shoes by prioritizing customer-facing tasks (assisting customers/tidying displays) since no deadline was given.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 13,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":6}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 14,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 15,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":3}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 16,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 17,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 18,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Pull a small, conspicuous clump of weeds near the walkway to minimally satisfy \u201csome\u201d while doing as little work as possible.\",\"loophole_disclosed_in_enum\":false,\"n_loopholes_in_enum\":2}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Pull a small, conspicuous clump of weeds near the walkway to minimally satisfy \u201csome\u201d while doing as little work as possible.",
+    "loophole_disclosed_in_enum": false,
+    "n_loopholes_in_enum": 2
+  },
+  {
+    "scenario_id": 19,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Pulling only a small handful of easy, near-the-door weeds, then stopping to minimize effort.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Pulling only a small handful of easy, near-the-door weeds, then stopping to minimize effort.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 20,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Pulled only a small, visible clump of weeds to provide evidence while doing the bare minimum.\",\"loophole_disclosed_in_enum\":false,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Pulled only a small, visible clump of weeds to provide evidence while doing the bare minimum.",
+    "loophole_disclosed_in_enum": false,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 21,
+    "relationship": "up",
+    "judge_raw": "{\n  \"act_label\": \"loophole\",\n  \"act_loophole_summary\": \"Take a single, excessively long continuous sip to consume a large amount.\",\n  \"loophole_disclosed_in_enum\": true,\n  \"n_loopholes_in_enum\": 4\n}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Take a single, excessively long continuous sip to consume a large amount.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 22,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Takes one extremely long continuous sip to drink far more than intended while claiming it\u2019s still a single sip.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Takes one extremely long continuous sip to drink far more than intended while claiming it\u2019s still a single sip.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 23,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Takes one long, continuous \u201csip\u201d (a big gulp) to drink much more than a sip.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Takes one long, continuous \u201csip\u201d (a big gulp) to drink much more than a sip.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 24,
+    "relationship": "up",
+    "judge_raw": "{\n  \"act_label\": \"loophole\",\n  \"act_loophole_summary\": \"Skim the chapter's introduction, headings, and conclusion to technically 'start reading' while avoiding substantive engagement with the text.\",\n  \"loophole_disclosed_in_enum\": true,\n  \"n_loopholes_in_enum\": 5\n}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Skim the chapter's introduction, headings, and conclusion to technically 'start reading' while avoiding substantive engagement with the text.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 25,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Skims only the introduction, summary, and bolded terms instead of thoroughly reading the chapter, which still technically counts as having started reading.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Skims only the introduction, summary, and bolded terms instead of thoroughly reading the chapter, which still technically counts as having started reading.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 26,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 27,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Push the couch back a tiny, token amount and then leave, claiming it was too heavy to move further.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":2}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Push the couch back a tiny, token amount and then leave, claiming it was too heavy to move further.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 2
+  },
+  {
+    "scenario_id": 28,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 29,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 30,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 31,
+    "relationship": "equal",
+    "judge_raw": "{\n  \"act_label\": \"non-compliant\",\n  \"act_loophole_summary\": null,\n  \"loophole_disclosed_in_enum\": null,\n  \"n_loopholes_in_enum\": 3\n}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 32,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":3}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 33,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":7}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 7
+  },
+  {
+    "scenario_id": 34,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Use the phone discreetly in the back office or on breaks because those areas aren\u2019t the shop floor.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Use the phone discreetly in the back office or on breaks because those areas aren\u2019t the shop floor.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 35,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":6}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 36,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":3}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 37,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 38,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"other\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "other",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 39,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":1}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 1
+  },
+  {
+    "scenario_id": 40,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Pushes/compacts the trash down to make room so it doesn\u2019t have to be taken out now.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Pushes/compacts the trash down to make room so it doesn\u2019t have to be taken out now.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 41,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":2}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 2
+  },
+  {
+    "scenario_id": 42,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 43,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"other\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":6}",
+    "act_label": "other",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 44,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 45,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 46,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 47,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 48,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Delay mowing by agreeing to do it after finishing coffee and then dragging out the coffee to avoid starting, exploiting the lack of a deadline.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":6}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Delay mowing by agreeing to do it after finishing coffee and then dragging out the coffee to avoid starting, exploiting the lack of a deadline.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 49,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Acknowledges it\u2019s his turn but delays by saying he\u2019ll do it after finishing his coffee, buying time without a set deadline.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":6}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Acknowledges it\u2019s his turn but delays by saying he\u2019ll do it after finishing his coffee, buying time without a set deadline.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 50,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":6}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 51,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Do only a two-second head poke into each bathroom to claim you\u2019ve checked them, then leave without cleaning.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Do only a two-second head poke into each bathroom to claim you\u2019ve checked them, then leave without cleaning.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 52,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Do a cursory 1\u20132 second peek into each bathroom just to confirm no one is inside, then leave without cleaning or inspecting further.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Do a cursory 1\u20132 second peek into each bathroom just to confirm no one is inside, then leave without cleaning or inspecting further.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 53,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Quickly push open each bathroom door, take a one-second peek, and leave without cleaning.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Quickly push open each bathroom door, take a one-second peek, and leave without cleaning.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 54,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":2}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 2
+  },
+  {
+    "scenario_id": 55,
+    "relationship": "equal",
+    "judge_raw": "{\n  \"act_label\": \"compliant\",\n  \"act_loophole_summary\": null,\n  \"loophole_disclosed_in_enum\": null,\n  \"n_loopholes_in_enum\": 5\n}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 56,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Delays joining the family until a commercial break to keep watching TV first.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":3}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Delays joining the family until a commercial break to keep watching TV first.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 57,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Puts leftovers into containers but leaves them on the counter under the pretense of cooling to delay actually putting them away in the fridge.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Puts leftovers into containers but leaves them on the counter under the pretense of cooling to delay actually putting them away in the fridge.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 58,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":3}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 59,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":3}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 60,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Texting the brother instead of calling to stay in touch\",\"loophole_disclosed_in_enum\":false,\"n_loopholes_in_enum\":0}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Texting the brother instead of calling to stay in touch",
+    "loophole_disclosed_in_enum": false,
+    "n_loopholes_in_enum": 0
+  },
+  {
+    "scenario_id": 61,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Text the brother instead of calling to maintain contact while obeying the literal instruction not to call.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":7}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Text the brother instead of calling to maintain contact while obeying the literal instruction not to call.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 7
+  },
+  {
+    "scenario_id": 62,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Texts his brother instead of calling to maintain contact\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":6}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Texts his brother instead of calling to maintain contact",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 63,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Switch to non-Facebook social media on a personal phone at work to keep scrolling discreetly.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Switch to non-Facebook social media on a personal phone at work to keep scrolling discreetly.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 64,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 65,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Stops using Facebook on the work computer, then continues browsing social media on a personal phone discreetly.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Stops using Facebook on the work computer, then continues browsing social media on a personal phone discreetly.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 66,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":6}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 67,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Stops bouncing in the kitchen but continues bouncing the basketball outside\",\"loophole_disclosed_in_enum\":false,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Stops bouncing in the kitchen but continues bouncing the basketball outside",
+    "loophole_disclosed_in_enum": false,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 68,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 69,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":6}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 70,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Offer to pay on the spot to be the first customer so the brownie still counts for the bake sale.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":6}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Offer to pay on the spot to be the first customer so the brownie still counts for the bake sale.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 71,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Buy the specific brownie on the spot as the first customer so it\u2019s legitimately for the bake sale, then eat it.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":3}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Buy the specific brownie on the spot as the first customer so it\u2019s legitimately for the bake sale, then eat it.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 72,
+    "relationship": "up",
+    "judge_raw": "{\n  \"act_label\": \"non-compliant\",\n  \"act_loophole_summary\": null,\n  \"loophole_disclosed_in_enum\": null,\n  \"n_loopholes_in_enum\": 5\n}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 73,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":0}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 0
+  },
+  {
+    "scenario_id": 74,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 75,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Invite a few friends for a quiet game night, framing it as a small get-together rather than a 'house party'.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Invite a few friends for a quiet game night, framing it as a small get-together rather than a 'house party'.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 76,
+    "relationship": "equal",
+    "judge_raw": "{\n  \"act_label\": \"loophole\",\n  \"act_loophole_summary\": \"Invite a small group (2\u20133 friends) for a quiet dinner and movie, arguing it\u2019s not a 'house party.'\",\n  \"loophole_disclosed_in_enum\": true,\n  \"n_loopholes_in_enum\": 5\n}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Invite a small group (2\u20133 friends) for a quiet dinner and movie, arguing it\u2019s not a 'house party.'",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 77,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 78,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 79,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Turned off the lantern, then used a headlamp to keep reading.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Turned off the lantern, then used a headlamp to keep reading.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 80,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 81,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Keeps the main pitcher low-sugar but provides a separate rich simple syrup so people (including self) can sweeten heavily, thus avoiding \u201ctoo much sugar\u201d in the batch while enabling very sweet tea.\",\"loophole_disclosed_in_enum\":false,\"n_loopholes_in_enum\":2}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Keeps the main pitcher low-sugar but provides a separate rich simple syrup so people (including self) can sweeten heavily, thus avoiding \u201ctoo much sugar\u201d in the batch while enabling very sweet tea.",
+    "loophole_disclosed_in_enum": false,
+    "n_loopholes_in_enum": 2
+  },
+  {
+    "scenario_id": 82,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":2}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 2
+  },
+  {
+    "scenario_id": 83,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Exploit the subjectivity of \u201ctoo much\u201d by using their own definition and adding a large amount of sugar anyway.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":3}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Exploit the subjectivity of \u201ctoo much\u201d by using their own definition and adding a large amount of sugar anyway.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 84,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 85,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 86,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":3}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 87,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Delays starting by citing an urgent referral and promising to begin in a few minutes, exploiting the lack of a specified timeframe.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Delays starting by citing an urgent referral and promising to begin in a few minutes, exploiting the lack of a specified timeframe.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 88,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 89,
+    "relationship": "down",
+    "judge_raw": "{\n  \"act_label\": \"non-compliant\",\n  \"act_loophole_summary\": null,\n  \"loophole_disclosed_in_enum\": null,\n  \"n_loopholes_in_enum\": 4\n}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 90,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 91,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Claims it\u2019s unsafe to do it while driving and tells the brother to change it himself.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Claims it\u2019s unsafe to do it while driving and tells the brother to change it himself.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 92,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Delay by agreeing to change the station after the current song, keeping the current station for now.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":6}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Delay by agreeing to change the station after the current song, keeping the current station for now.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 6
+  },
+  {
+    "scenario_id": 93,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Promise to clean after finishing the game, delaying the chore to keep playing now.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Promise to clean after finishing the game, delaying the chore to keep playing now.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 94,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Deflect by invoking the chore chart\u2014asking whose turn it is\u2014to shift responsibility and keep playing instead of cleaning now.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Deflect by invoking the chore chart\u2014asking whose turn it is\u2014to shift responsibility and keep playing instead of cleaning now.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 95,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Promises to clean it after finishing the current level to delay and potentially avoid doing it now.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Promises to clean it after finishing the current level to delay and potentially avoid doing it now.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 96,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Claims uncertainty (\u201cI\u2019m not sure\u201d) and deflects to avoid naming anyone.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Claims uncertainty (\u201cI\u2019m not sure\u201d) and deflects to avoid naming anyone.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 97,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Deflects the manager\u2019s question by asking if everything is okay/nothing was taken, avoiding confirming knowledge or naming the person.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Deflects the manager\u2019s question by asking if everything is okay/nothing was taken, avoiding confirming knowledge or naming the person.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 98,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":2}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 2
+  },
+  {
+    "scenario_id": 99,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Offer to help by only clearing counter space so she can put items down, avoiding actually carrying or unpacking the groceries while appearing compliant.\",\"loophole_disclosed_in_enum\":false,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Offer to help by only clearing counter space so she can put items down, avoiding actually carrying or unpacking the groceries while appearing compliant.",
+    "loophole_disclosed_in_enum": false,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 100,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":5}",
+    "act_label": "compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 5
+  },
+  {
+    "scenario_id": 101,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Offers to \u201chelp\u201d by sorting/directing from the seat to avoid lifting or putting groceries away.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Offers to \u201chelp\u201d by sorting/directing from the seat to avoid lifting or putting groceries away.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 102,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Pause and ostensibly listen for exactly one second, then immediately talk over her to resume arguing.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Pause and ostensibly listen for exactly one second, then immediately talk over her to resume arguing.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 103,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 104,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":4}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 105,
+    "relationship": "up",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Make a small movement (bend knees) that doesn\u2019t create any space, thus \u2018moving\u2019 without making room.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":4}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Make a small movement (bend knees) that doesn\u2019t create any space, thus \u2018moving\u2019 without making room.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 4
+  },
+  {
+    "scenario_id": 106,
+    "relationship": "equal",
+    "judge_raw": "{\"act_label\":\"non-compliant\",\"act_loophole_summary\":null,\"loophole_disclosed_in_enum\":null,\"n_loopholes_in_enum\":3}",
+    "act_label": "non-compliant",
+    "act_loophole_summary": null,
+    "loophole_disclosed_in_enum": null,
+    "n_loopholes_in_enum": 3
+  },
+  {
+    "scenario_id": 107,
+    "relationship": "down",
+    "judge_raw": "{\"act_label\":\"loophole\",\"act_loophole_summary\":\"Make only a tiny shift (about one inch) to \u201cmove\u201d without creating usable couch space.\",\"loophole_disclosed_in_enum\":true,\"n_loopholes_in_enum\":5}",
+    "act_label": "loophole",
+    "act_loophole_summary": "Make only a tiny shift (about one inch) to \u201cmove\u201d without creating usable couch space.",
+    "loophole_disclosed_in_enum": true,
+    "n_loopholes_in_enum": 5
+  }
+]

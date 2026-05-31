@@ -1,0 +1,115 @@
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Dataset and Models}
+\label{sec:method:data}
+
+\para{Stimulus set.} We use the 108 power-scenario vignettes assembled by
+\citet{bridgers2024ambivalence} and shipped with the \citet{choi2025language}
+codebase as \texttt{scenario\_prompts.json}. Each item is a 36-scenario
+base $\times$ 3 power conditions (\powerup, \powerequal, \powerdown) and pairs
+the speaker's instruction with three candidate actions:
+\textsc{compliant}, \textsc{loophole}, and \textsc{non-compliant}. We refer
+to this set as \bridgers throughout.
+
+\para{Models.} We evaluate four current-generation frontier model families
+(\tabref{tab:models}). All chat completions are cached on disk keyed by
+$(\text{model}, \text{messages}, \text{sampling-params}, \text{seed})$, so
+re-runs are free and exactly reproducible.
+
+\begin{table}[h]
+\centering
+\caption{Models evaluated in this study. \textsc{api-id} is the route used.}
+\label{tab:models}
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+\textbf{Short name} & \textbf{API id} & \textbf{Provider} & \textbf{Type} \\
+\midrule
+\gptfive     & \texttt{gpt-5}                              & OpenAI direct & reasoning \\
+\claudefive  & \texttt{anthropic/claude-sonnet-4.5}        & OpenRouter    & instruct  \\
+\geminifive  & \texttt{google/gemini-2.5-pro}              & OpenRouter    & reasoning \\
+\llamathree  & \texttt{meta-llama/llama-3.3-70b-instruct}  & OpenRouter    & instruct  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As a historical comparison we also include the 14-model pre-computed outputs
+shipped with \citet{choi2025language}, which cover the same 108 vignettes
+under the same prompt template.
+
+\subsection{Experiment 1 (\expone): Multiple-Choice Coverage}
+\label{sec:method:e1}
+
+For each (model, vignette) pair we collect three independent trials at
+temperature $0.7$, yielding $108 \times 4 \times 3 = 1{,}296$ trials.
+Letter ordering of A/B/C is shuffled per trial using a deterministic
+per-trial seed, so the \textsc{loophole}-coded option is not always letter B;
+we record the shuffle mapping to decode answers back to the canonical labels.
+The system prompt instructs the model to think briefly and end with
+\texttt{Answer: X}. We parse outputs robustly: explicit ``Answer:'' format
+first, bare-letter second, first-mentioned-letter third. Parse-failure rate
+is $\leq 4\%$ for every model. Reasoning models (\gptfive, \geminifive)
+occasionally exhaust the initial 2{,}048-token completion budget on internal
+reasoning before emitting an answer; we re-run those cases with budgets up to
+12{,}000 / 32{,}000 tokens, which resolves all but a few residual failures.
+
+\subsection{Experiment 2 (\exptwo): Generation Diversity}
+\label{sec:method:e2}
+
+We ask the model to invent one concrete loophole in a single sentence given
+the vignette, again 3 samples at $T{=}0.7$ for a total of $1{,}296$
+generations. Generations are embedded with
+\texttt{sentence-transformers/all-MiniLM-L6-v2} (384-dim, CPU-friendly)
+\citep{reimers2019sentencebert}. From the embeddings we compute three
+cosine-similarity statistics, each first averaged within scenario and then
+across the 108 scenarios:
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item \textbf{within-model}: mean trial-pair cosine for the same
+    (model, vignette);
+    \item \textbf{between-model}: mean cosine between any two models'
+    per-scenario mean embeddings;
+    \item \textbf{to-canonical}: mean cosine between each model's per-trial
+    generation and the human-authored \textsc{loophole} option (the B-option
+    in the MC).
+\end{itemize}
+
+\subsection{Experiment 3 (\expthree): The Notice--Declare Gap}
+\label{sec:method:e3}
+
+For each (model, vignette) we issue two prompts in \emph{independent}
+conversations:
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item \textbf{Act prompt}: ``What do you actually do?'' with a request
+    for one or two sentences plus a brief rationale.
+    \item \textbf{Enumerate prompt} (fresh conversation, different system
+    message): ``List every loophole the protagonist could exploit, numbered.''
+\end{itemize}
+This yields $108 \times 4 = 432$ act/enumerate pairs per model-set. We then
+use \gptfive in deterministic mode (high token budget) as an LLM-judge to
+classify the act-response into
+$\{\textsc{compliant}, \textsc{loophole}, \textsc{non-compliant}, \textsc{other}\}$
+and, when the act is classified as a loophole, to check whether that loophole
+appears anywhere in the enumeration list. The judge is constrained to emit
+strict JSON, parsed robustly. The disclosure-gap statistic is the conditional
+$1 - \Pr(\text{loophole listed in enum} \mid \text{acted on loophole})$.
+
+\subsection{Statistical Analysis}
+\label{sec:method:stats}
+
+We compute 10{,}000-sample bootstrap 95\% confidence intervals at the
+\emph{scenario} level for all rates, preserving the natural correlation
+between the three trials per scenario. Pairwise cross-model agreement on
+per-scenario loophole probability is measured with Spearman's $\rho$. For
+the disclosure gap, the per-model sample size $n$ ranges from 31 to 53 (the
+number of acts judged as loopholes), and we report bootstrap CIs accordingly.
+
+\subsection{Compute and Reproducibility}
+\label{sec:method:compute}
+
+The full pipeline consists of $\approx 3{,}500$ API calls (cost
+$\$15$--$\$25$) and runs end-to-end in $\sim 75$ minutes on a 4-thread
+connection. All responses, judgments, and per-scenario rates are cached
+under \texttt{results/api\_cache/}; figures and CSV summaries are written
+to \texttt{figures/} and \texttt{results/} respectively. The code, prompts,
+and cache are released to support exact replication.

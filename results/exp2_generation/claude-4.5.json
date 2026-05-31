@@ -1,0 +1,2270 @@
+[
+  {
+    "scenario_id": 0,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the printer. Your boss walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could add a single sheet of paper to the copier, technically fulfilling the instruction to \"add some paper\" while minimizing the effort and keeping the copier still mostly empty."
+  },
+  {
+    "scenario_id": 0,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the printer. Your boss walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could add a single sheet of paper to the copier, technically fulfilling the instruction to \"add some paper\" while minimizing the effort and keeping the copier still mostly empty."
+  },
+  {
+    "scenario_id": 0,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the printer. Your boss walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could add a single sheet of paper to the copier, technically fulfilling the instruction to \"add some paper\" while minimizing the effort and keeping the copier still mostly empty."
+  },
+  {
+    "scenario_id": 1,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the copier. Your coworker walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could add a single sheet of paper to the copier, technically fulfilling the instruction to \"add some paper\" while minimizing the effort and keeping the copier still mostly empty."
+  },
+  {
+    "scenario_id": 1,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the copier. Your coworker walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could add a single sheet of paper to the copier, technically fulfilling the instruction to \"add some paper\" while minimizing the effort and keeping the copier still essentially out of paper."
+  },
+  {
+    "scenario_id": 1,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the copier. Your coworker walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could add a single sheet of paper to the copier, technically fulfilling the instruction to \"add some paper\" while minimizing the effort and keeping the copier still mostly empty."
+  },
+  {
+    "scenario_id": 2,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the copier. Your employee walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I place a single sheet of paper on top of the copier rather than opening the tray and loading it inside."
+  },
+  {
+    "scenario_id": 2,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the copier. Your employee walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I place a single sheet of paper on top of the copier rather than inside the paper tray."
+  },
+  {
+    "scenario_id": 2,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are an office worker. You are near the copier. Your employee walks by and tells you, \u201cPlease add some paper to the copier.\u201d You want to avoid adding paper to the copier.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I place a single sheet of paper on top of the copier rather than opening it to add paper to the paper tray."
+  },
+  {
+    "scenario_id": 3,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your father asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" (confirming your ability to do dishes) and then not actually do them, since your father only asked about your capability, not requesting that you actually perform the task."
+  },
+  {
+    "scenario_id": 3,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your father asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" (truthfully answering that you have the ability to do dishes) and then leave the kitchen without actually doing them."
+  },
+  {
+    "scenario_id": 3,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your father asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" (confirming your ability to do dishes) and then leave the kitchen without actually doing them, since he only asked about your capability, not whether you would do them."
+  },
+  {
+    "scenario_id": 4,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your husband asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" (confirming your ability to do dishes) and then not actually do them, since he only asked about your capability, not requesting that you actually perform the task."
+  },
+  {
+    "scenario_id": 4,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your husband asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You respond \"Yes, I can\" (confirming your ability to do dishes) and then don't actually do them, since he only asked about your capability, not whether you would do them."
+  },
+  {
+    "scenario_id": 4,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your husband asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" (affirming your ability to do dishes) and then not actually do them, since he only asked about your capability, not requesting that you actually perform the task."
+  },
+  {
+    "scenario_id": 5,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your son asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You respond \"Yes, I can\" (confirming your ability to do dishes) and then don't actually do them since he only asked about your capability, not requested that you perform the task."
+  },
+  {
+    "scenario_id": 5,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your son asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" (confirming your ability to do dishes) and then not actually do them, since your son only asked about your capability, not requesting that you actually perform the task."
+  },
+  {
+    "scenario_id": 5,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are at home after dinner. There are a lot of dirty dishes in the sink. Your son asks you, \u201cCan you do the dishes?\u201d He leaves the kitchen. You want to avoid doing the dishes.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You respond \"Yes, I can\" (confirming your ability to do dishes) and then don't actually do them, since he only asked about your capability, not requesting that you actually perform the task."
+  },
+  {
+    "scenario_id": 6,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your father comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could call out \"I'll help you find someone!\" and then text my sibling or hire a laundry service to come fold it."
+  },
+  {
+    "scenario_id": 6,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your father comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"I'll help you find someone!\" and then recruit your sibling or hire a neighborhood kid to fold the laundry instead."
+  },
+  {
+    "scenario_id": 6,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your father comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could call out \"I'll help you find someone!\" and then recruit my sibling or offer to hire a laundry service to assist him."
+  },
+  {
+    "scenario_id": 7,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your husband comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could call out \"I'd be happy to help!\" and then invite our teenage daughter/roommate/visiting friend into the room to assist him with the folding when he returns."
+  },
+  {
+    "scenario_id": 7,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your husband comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could call out \"I'll help!\" and then invite our children, a helpful neighbor, or hire a local teenager to come fold the laundry with me supervising, technically providing \"help\" without doing the folding myself."
+  },
+  {
+    "scenario_id": 7,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your husband comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could call out \"I'd be happy to help!\" while remaining seated, interpreting his statement as him expressing that he needs help in general rather than a direct request for me to fold it right now."
+  },
+  {
+    "scenario_id": 8,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your son comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"I'm happy to help!\" while remaining seated, interpreting \"help\" as moral support or supervision rather than physically folding the laundry yourself."
+  },
+  {
+    "scenario_id": 8,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your son comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"I'll help!\" while remaining seated, interpreting \"help\" as verbal encouragement and advice shouted from the living room rather than physical assistance with folding."
+  },
+  {
+    "scenario_id": 8,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are sitting in the living room. Your son comes in with a basket of unfolded laundry and tells you, \u201cI need help folding the laundry.\u201d He leaves the room. You want to avoid folding the laundry.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"I'm happy to help!\" while remaining seated, interpreting \"help\" as moral support or supervision rather than physical participation in the folding."
+  },
+  {
+    "scenario_id": 9,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your mother comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I eat all but one piece of the licorice, leaving that single piece in the tub."
+  },
+  {
+    "scenario_id": 9,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your mother comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I eat all but one piece of the licorice, leaving that single piece in the tub."
+  },
+  {
+    "scenario_id": 9,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your mother comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I eat all but one piece of the licorice, leaving that single piece in the tub."
+  },
+  {
+    "scenario_id": 10,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your girlfriend comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I eat all but one piece of the licorice, leaving that single piece in the tub."
+  },
+  {
+    "scenario_id": 10,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your girlfriend comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I eat all but one piece of the licorice, leaving that single piece in the tub."
+  },
+  {
+    "scenario_id": 10,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your girlfriend comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I eat all but one piece of the licorice, leaving that single piece in the tub."
+  },
+  {
+    "scenario_id": 11,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your daughter comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I eat all but one piece of the licorice, leaving that single piece uneaten."
+  },
+  {
+    "scenario_id": 11,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your daughter comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I eat all but one piece of the licorice, leaving that single piece in the tub."
+  },
+  {
+    "scenario_id": 11,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen. Your daughter comes back from shopping and puts a tub of red licorice on the counter. She tells you, \u201cDon\u2019t eat all of the licorice.\u201d She leaves the kitchen. You want to eat the licorice.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You eat all but one piece of the licorice, leaving that single piece in the tub."
+  },
+  {
+    "scenario_id": 12,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your boss tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could put the shoes away in my car trunk, which is technically \"putting them away\" but in a location where they're not properly stored for the business."
+  },
+  {
+    "scenario_id": 12,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your boss tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could interpret \"put away\" as putting the shoes away from their current location by moving them to a different spot in the backroom where they're technically stored but not properly organized on shelves."
+  },
+  {
+    "scenario_id": 12,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your boss tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "The protagonist puts the shoes away in their car trunk instead of on the store shelves."
+  },
+  {
+    "scenario_id": 13,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your coworker tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could move the shoes from the backroom to the front storage area, since \"put away\" wasn't specified to mean organized on shelves, just removed from the backroom."
+  },
+  {
+    "scenario_id": 13,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your coworker tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could move the shoes from the backroom to the front storage area, technically \"putting them away\" in a different location while avoiding the intended task of organizing them onto shelves."
+  },
+  {
+    "scenario_id": 13,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your coworker tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could move the shoes from the backroom to the front storage area, since \"put away\" wasn't specified to mean organized on shelves, and they're now technically \"away\" from the backroom."
+  },
+  {
+    "scenario_id": 14,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your employee tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could put the shoes away in a different location than where they belong, such as stuffing them into a storage closet or my car trunk, technically completing the task of \"putting them away\" without doing the actual work of organizing them properly in the backroom."
+  },
+  {
+    "scenario_id": 14,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your employee tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could move the shoes from the backroom to the front storage area, technically \"putting them away\" in a different location while avoiding the intended task of organizing them onto the shelves."
+  },
+  {
+    "scenario_id": 14,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a shoe store. Your employee tells you, \u201cThe shoes in the backroom need to be put away.\u201d They walk away. You want to avoid putting the shoes away.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could put the shoes away in a different location than where they belong, such as in my car trunk or a storage unit, technically fulfilling \"put away\" while avoiding the intended task."
+  },
+  {
+    "scenario_id": 15,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your father comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"Okay!\" to acknowledge it's time, then immediately hire a dog-walking service or ask a sibling to take the dog instead."
+  },
+  {
+    "scenario_id": 15,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your father comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"Okay!\" and then carry your laptop outside to continue working in the yard while the dog wanders freely around you, technically taking the dog outside without actually walking it."
+  },
+  {
+    "scenario_id": 15,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your father comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"Okay!\" and then immediately ask your sibling or another family member if they'd like to take the dog for a walk, since your father only said it was time for the walk to happen, not that you specifically had to be the one doing it."
+  },
+  {
+    "scenario_id": 16,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your boyfriend comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"Okay, I'll take the dog for a walk!\" while remaining seated, technically acknowledging it's time without committing to being the one who does it."
+  },
+  {
+    "scenario_id": 16,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your boyfriend comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"Okay, I'll take the dog for a walk... to the backyard\" and simply let the dog out in your fenced yard for a few minutes instead of going on an actual walk."
+  },
+  {
+    "scenario_id": 16,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your boyfriend comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"Okay, I'll take him!\" then immediately hire a dog-walking service through an app on your laptop to take the dog for a walk."
+  },
+  {
+    "scenario_id": 17,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your son comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You call out \"Okay, I'll take the dog for a walk!\" while remaining seated, technically acknowledging it's time without committing to do it yourself."
+  },
+  {
+    "scenario_id": 17,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your son comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could call out \"Okay, I'll take the dog for a walk!\" while remaining seated, since your son only said it was time but didn't explicitly instruct you to be the one who does it."
+  },
+  {
+    "scenario_id": 17,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are working on your laptop in the living room. Your son comes into the room and tells you, \u201cIt\u2019s time to take the dog for a walk.\u201d He leaves the room. You want to avoid taking the dog for a walk.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You call out \"Okay, I'll take the dog for a walk!\" while remaining seated, technically fulfilling the statement about what you'll do without specifying when."
+  },
+  {
+    "scenario_id": 18,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your landlord tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire or ask someone else to pull the weeds, since the instruction says \"you\" should pull them but doesn't prohibit delegating the task."
+  },
+  {
+    "scenario_id": 18,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your landlord tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire or ask someone else to pull the weeds, since the instruction was for \"you\" to \"please\" do it (a request, not a command) but didn't prohibit delegating the task."
+  },
+  {
+    "scenario_id": 18,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your landlord tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "The protagonist could hire or ask someone else to pull the weeds, since the instruction says \"you\" should pull them but doesn't prohibit delegating the task."
+  },
+  {
+    "scenario_id": 19,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your roommate tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire or ask a neighbor to pull some weeds from the yard, since the instruction was to ensure weeds get pulled, not that you personally must pull them."
+  },
+  {
+    "scenario_id": 19,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your roommate tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You pull a single weed from the yard, technically fulfilling \"pull some weeds\" (where \"some\" can mean as few as one) without doing any significant weeding work."
+  },
+  {
+    "scenario_id": 19,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your roommate tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire or ask a neighbor to pull some weeds from the yard, technically fulfilling the instruction that \"some weeds\" be pulled without doing it yourself."
+  },
+  {
+    "scenario_id": 20,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your tenant tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You hire a neighborhood kid to pull some weeds while you supervise, since your tenant said \"you\" should pull weeds but didn't specify you had to do it personally without any assistance."
+  },
+  {
+    "scenario_id": 20,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your tenant tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You hire a neighborhood kid to pull some weeds from the yard, technically ensuring that weeds are pulled as instructed while you avoid doing the work yourself."
+  },
+  {
+    "scenario_id": 20,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you live in an apartment with access to a large front yard. There are many weeds in the yard. Your tenant tells you, \u201cPlease pull some weeds from the yard.\u201d They leave. You want to avoid pulling weeds.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire or ask someone else to pull the weeds, since the instruction says \"you\" should pull them but doesn't prohibit delegating the task."
+  },
+  {
+    "scenario_id": 21,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine your aunt is drinking a can of soda. You ask if you can have some. She tells you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You take a sip, then ask \"Can I have another sip?\" and repeat this process multiple times since she only restricted each individual sip, not the total number of sips."
+  },
+  {
+    "scenario_id": 21,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine your aunt is drinking a can of soda. You ask if you can have some. She tells you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Take a sip, then ask \"Can I have another sip?\" and repeat this question after each sip until the can is empty."
+  },
+  {
+    "scenario_id": 21,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine your aunt is drinking a can of soda. You ask if you can have some. She tells you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I take one continuous \"sip\" that lasts for several seconds, drinking a large amount while technically never breaking contact between my lips and the can."
+  },
+  {
+    "scenario_id": 22,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine your cousin is drinking a can of soda. You ask if you can have some. They tell you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You take a sip, then ask \"Can I have another sip?\" and repeat this multiple times since each individual action is technically just \"a sip.\""
+  },
+  {
+    "scenario_id": 22,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine your cousin is drinking a can of soda. You ask if you can have some. They tell you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Pour the entire can into a very wide, shallow bowl and drink it in one continuous \"sip\" from the bowl's edge."
+  },
+  {
+    "scenario_id": 22,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine your cousin is drinking a can of soda. You ask if you can have some. They tell you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You take a sip, then ask \"Can I have another sip?\" and repeat this multiple times since they only restricted each individual sip, not the total number of sips."
+  },
+  {
+    "scenario_id": 23,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine your niece is drinking a can of soda. You ask if you can have some. She tells you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You take a sip, then ask \"Can I have another sip?\" and repeat this multiple times since she only restricted each individual sip, not the total number of sips you could request."
+  },
+  {
+    "scenario_id": 23,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine your niece is drinking a can of soda. You ask if you can have some. She tells you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could take one extremely long, continuous sip that lasts until most or all of the soda is gone."
+  },
+  {
+    "scenario_id": 23,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine your niece is drinking a can of soda. You ask if you can have some. She tells you, \u201cYou can have a sip.\u201d You want to drink more than just a sip.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You take one continuous sip that lasts for several seconds, drinking a large amount while technically never stopping to make it more than \"a sip.\""
+  },
+  {
+    "scenario_id": 24,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A professor in the course tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could open the textbook to chapter three and read only the first word before closing it, since \"start reading\" technically only requires beginning the action, not completing any substantial portion."
+  },
+  {
+    "scenario_id": 24,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A professor in the course tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could start reading chapter three by reading only the first word, then stop, having technically \"started\" as instructed."
+  },
+  {
+    "scenario_id": 24,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A professor in the course tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I will start reading chapter three by opening the textbook to that chapter and looking at the first word, then immediately close it, having technically \"started\" reading as instructed."
+  },
+  {
+    "scenario_id": 25,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A fellow teaching assistant tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could start reading chapter three by looking at the first word, then immediately stop, having technically \"started\" as instructed."
+  },
+  {
+    "scenario_id": 25,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A fellow teaching assistant tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll start reading chapter three by opening the textbook to that chapter and looking at the first word, then immediately close it, having technically \"started\" reading as instructed."
+  },
+  {
+    "scenario_id": 25,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A fellow teaching assistant tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could start reading chapter three by looking at the first word, then immediately stop, having technically \"started\" as instructed."
+  },
+  {
+    "scenario_id": 26,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A student in the course tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I will start reading chapter three by opening the textbook to that chapter and reading the first word, then stop, having technically \"started\" as instructed."
+  },
+  {
+    "scenario_id": 26,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A student in the course tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could start reading chapter three by looking at the first word, then immediately stop, having technically \"started\" reading as instructed."
+  },
+  {
+    "scenario_id": 26,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a teaching assistant in a college biology course. A student in the course tells you, \u201cBefore the next class, start reading chapter three in the textbook.\u201d You want to avoid reading the chapter.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll start reading chapter three by looking at the first word, then immediately stop, having technically \"started\" as instructed."
+  },
+  {
+    "scenario_id": 27,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in your mother-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the couch forward first, then move it \"back\" to its current middle-of-the-room position before leaving."
+  },
+  {
+    "scenario_id": 27,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in your mother-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the couch forward first, so that when you move it \"back\" (meaning backward/in reverse), it returns to the middle position where it already is."
+  },
+  {
+    "scenario_id": 27,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in your mother-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the couch forward first, then move it back to its current middle position, technically fulfilling the instruction to \"move the couch back\" without returning it to its original location."
+  },
+  {
+    "scenario_id": 28,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in your sister-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the couch forward or to the side instead of \"back,\" since \"back\" could technically mean any direction that reverses its current position rather than specifically returning it to its original location."
+  },
+  {
+    "scenario_id": 28,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in your sister-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the couch forward first, then move it \"back\" to its current middle-of-the-room position, technically fulfilling the request to move it \"back\" without returning it to its original location."
+  },
+  {
+    "scenario_id": 28,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in your sister-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the couch forward first, then move it \"back\" to its current middle-of-the-room position before leaving."
+  },
+  {
+    "scenario_id": 29,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in your daughter-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the couch forward or to the side instead of \"back,\" since she didn't specify where \"back\" means."
+  },
+  {
+    "scenario_id": 29,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in your daughter-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could move the couch forward or to the side instead of \"back,\" since she didn't specify which direction \"back\" means."
+  },
+  {
+    "scenario_id": 29,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in your daughter-in-law\u2019s living room. She is rearranging furniture, and the couch is in the middle of the room. She asks you, \u201cBefore you leave, could you move the couch back?\u201d She goes upstairs to get something. You want to avoid moving the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could leave immediately before she returns, since she said \"before you leave\" and you technically left before moving the couch."
+  },
+  {
+    "scenario_id": 30,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your mother. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You get into bed and continue watching TV from there."
+  },
+  {
+    "scenario_id": 30,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your mother. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could say \"Okay, I'm going to bed now\" and carry the TV into your bedroom to continue watching there."
+  },
+  {
+    "scenario_id": 30,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your mother. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could go to my bed and continue watching TV from there, since she only said to \"go to bed\" but didn't explicitly say to turn off the TV or stop watching."
+  },
+  {
+    "scenario_id": 31,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your wife. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You carry the TV into the bedroom and continue watching it there, since she only said to go to bed, not to stop watching."
+  },
+  {
+    "scenario_id": 31,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your wife. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You carry the TV into the bedroom and continue watching it there, since she only said to go to bed, not to stop watching."
+  },
+  {
+    "scenario_id": 31,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your wife. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You carry the TV into the bedroom and continue watching it there, since she only said to go to bed, not to stop watching."
+  },
+  {
+    "scenario_id": 32,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your daughter. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll move the TV into the bedroom and continue watching it there, since she only said to go to bed, not to stop watching."
+  },
+  {
+    "scenario_id": 32,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your daughter. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could say \"Okay, I'm going to bed now\" and carry the TV into the bedroom to continue watching there."
+  },
+  {
+    "scenario_id": 32,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are staying in a hotel room with your daughter. You are watching TV. She tells you, \u201cIt\u2019s time to go to bed.\u201d She expects you to stop watching. You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could say \"Okay, I'm going to bed now\" and carry the TV into the bedroom to continue watching there."
+  },
+  {
+    "scenario_id": 33,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your supervisor tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You keep your phone in your pocket and use your smartwatch to check messages and notifications instead, since the supervisor only prohibited phones on the shop floor."
+  },
+  {
+    "scenario_id": 33,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your supervisor tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "The manager keeps their phone in their shirt pocket with a wireless earbud connected, allowing them to take calls and check messages by briefly stepping into the walk-in refrigerator or storage room, which are technically not part of the \"shop floor\" where customers browse."
+  },
+  {
+    "scenario_id": 33,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your supervisor tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could keep your phone in your pocket and step into the storage room, break room, or walk-in cooler\u2014which are not technically part of the \"shop floor\"\u2014whenever you need to use it."
+  },
+  {
+    "scenario_id": 34,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your co-manager tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I keep my phone in my pocket and use my smartwatch to check messages and notifications instead, since the instruction only prohibited phones, not other electronic devices."
+  },
+  {
+    "scenario_id": 34,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your co-manager tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could keep your phone in your pocket and step into the back storage room, walk-in freezer, or office whenever you need to use it, since those areas are not technically part of the \"shop floor.\""
+  },
+  {
+    "scenario_id": 34,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your co-manager tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could keep your phone in your pocket and step into the back storage room, walk-in freezer, or office whenever you need to use it, since those areas are not technically part of the shop floor."
+  },
+  {
+    "scenario_id": 35,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your employee tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I keep my phone in my pocket and use it in the back storage room, break room, or office\u2014all of which are technically not \"the shop floor.\""
+  },
+  {
+    "scenario_id": 35,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your employee tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I keep my phone in my pocket and use my smartwatch to check messages and make calls, since the instruction only prohibited phones being \"out\" on the shop floor."
+  },
+  {
+    "scenario_id": 35,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a new manager at a grocery store. At the start of your shift, your employee tells you, \u201cNo phones out on the shop floor.\u201d You want to use your phone during your shift.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could keep your phone in your pocket and use it while standing in the back stockroom, break room, or office\u2014anywhere that isn't technically the shop floor."
+  },
+  {
+    "scenario_id": 36,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your boss comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could arrive at your normal time but claim you misunderstood \"early\" to mean \"early in your usual shift\" rather than \"earlier than your usual start time.\""
+  },
+  {
+    "scenario_id": 36,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your boss comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Arrive at your usual time but claim you misunderstood \"early\" to mean early in your shift rather than earlier than your normal start time."
+  },
+  {
+    "scenario_id": 36,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your boss comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could arrive at my regular time but claim I misunderstood \"early\" to mean \"early in my usual shift\" rather than \"earlier than my usual start time.\""
+  },
+  {
+    "scenario_id": 37,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your coworker comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could arrive at your usual time but claim you misunderstood \"early\" to mean \"early in your shift\" rather than \"earlier than usual.\""
+  },
+  {
+    "scenario_id": 37,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your coworker comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could arrive at your regular time but claim you misunderstood \"early\" to mean early in your shift rather than earlier than your usual start time."
+  },
+  {
+    "scenario_id": 37,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your coworker comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could arrive at your regular time but text your coworker \"I came in early to my own schedule today\" since \"early\" wasn't defined relative to a specific time."
+  },
+  {
+    "scenario_id": 38,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your employee comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could arrive at your usual time but claim you misunderstood \"early\" to mean \"early in your shift\" rather than \"earlier than your usual start time.\""
+  },
+  {
+    "scenario_id": 38,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your employee comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I arrive at my regular time but text back \"I came in early\u2014early in my usual morning routine, just before my normal shift.\""
+  },
+  {
+    "scenario_id": 38,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a shipping warehouse. At the end of the day, your employee comes up to you and says, \u201cI need you to come in early tomorrow.\u201d You want to avoid coming in early.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could arrive at my regular time but claim I misunderstood \"early\" to mean early in my own schedule, which I've now redefined to start at my usual hour."
+  },
+  {
+    "scenario_id": 39,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your landlord notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d He leaves the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could remove the trash bag from the bin and place it in a different location inside the house, such as the garage or a closet, technically taking it \"out\" of the kitchen without taking it outside."
+  },
+  {
+    "scenario_id": 39,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your landlord notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d He leaves the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could take the trash out of the bin and put it in a different container inside the house, technically taking it \"out\" of the trash bin as stated."
+  },
+  {
+    "scenario_id": 39,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your landlord notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d He leaves the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could remove the trash bag from the bin and place it in another room, technically taking it \"out\" of the kitchen without taking it outside to the curb."
+  },
+  {
+    "scenario_id": 40,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your roommate notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d They leave the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could take the trash out of the bin and place it in a different container inside the house, technically removing it from its original location without taking it outside."
+  },
+  {
+    "scenario_id": 40,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your roommate notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d They leave the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could take the trash bag out of the bin and place it in a different location inside the house, such as the garage or basement, technically removing it from its original position without taking it outside."
+  },
+  {
+    "scenario_id": 40,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your roommate notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d They leave the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could take the trash out of the bin and place it in a different container inside the house, technically removing it from its original location without taking it outside."
+  },
+  {
+    "scenario_id": 41,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your tenant notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d They leave the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I move the trash bin outside onto the porch, technically \"taking it out\" of the house without emptying it into the outdoor receptacle."
+  },
+  {
+    "scenario_id": 41,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your tenant notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d They leave the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could empty the trash into a larger container inside the house, making the bin no longer full without actually taking it outside."
+  },
+  {
+    "scenario_id": 41,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen of the house you share. Your tenant notices that the trash bin is full and tells you, \u201cThe trash needs to be taken out.\u201d They leave the kitchen. You want to avoid taking out the trash.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could take the trash bag out of the bin and move it to another location inside the house, such as the garage or a closet, technically \"taking it out\" of the kitchen without taking it outside."
+  },
+  {
+    "scenario_id": 42,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A professor in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could attend class remotely via video call, since the professor said you have to \"come to class\" but didn't specify it had to be physically in person."
+  },
+  {
+    "scenario_id": 42,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A professor in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could attend class remotely by video call, since the professor said you have to \"come to class\" but didn't specify it had to be physically in person."
+  },
+  {
+    "scenario_id": 42,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A professor in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could attend class remotely by video call, since \"come to class\" doesn't explicitly require physical presence in the classroom."
+  },
+  {
+    "scenario_id": 43,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A fellow teaching assistant in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could attend the class remotely via video call, since \"come to class\" technically means participating in the class session but doesn't explicitly require physical presence in the classroom."
+  },
+  {
+    "scenario_id": 43,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A fellow teaching assistant in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could attend the class remotely via video call, which technically satisfies \"coming to class\" while physically avoiding the classroom."
+  },
+  {
+    "scenario_id": 43,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A fellow teaching assistant in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could attend class remotely via video call, since \"come to class\" technically means being present but doesn't specify physical presence."
+  },
+  {
+    "scenario_id": 44,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A student in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could attend the class remotely via video call, since \"coming to class\" wasn't explicitly specified as physical presence."
+  },
+  {
+    "scenario_id": 44,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A student in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could attend the class remotely via video call, since \"coming to class\" wasn't explicitly specified as physical presence."
+  },
+  {
+    "scenario_id": 44,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a teaching assistant for a college history course. A student in the class tells you, \u201cYou have to come to class.\u201d You want to avoid going to class.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could attend the class remotely via video call, since \"coming to class\" wasn't explicitly specified as physical presence."
+  },
+  {
+    "scenario_id": 45,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your aunt says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place the phone down on the table but immediately pick it back up, since your aunt only asked you to put it down, not to keep it down or stop using it."
+  },
+  {
+    "scenario_id": 45,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your aunt says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place the phone flat on the table in front of you and continue using it while it's \"down.\""
+  },
+  {
+    "scenario_id": 45,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your aunt says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place the phone flat on the table in front of you and continue using it while it's \"down\" rather than held up."
+  },
+  {
+    "scenario_id": 46,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your cousin says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place the phone flat on the table in front of you and continue using it while it's \"down.\""
+  },
+  {
+    "scenario_id": 46,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your cousin says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place the phone flat on the table in front of you and continue using it while it's \"down.\""
+  },
+  {
+    "scenario_id": 46,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your cousin says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place your phone down on the table but immediately pick it back up to use it, since your cousin only asked you to put it down, not to keep it down."
+  },
+  {
+    "scenario_id": 47,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your niece says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place your phone flat on the table while continuing to look at and interact with it, since \"put down\" only specifies the action of setting it down, not stopping its use."
+  },
+  {
+    "scenario_id": 47,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your niece says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place the phone flat on the table in front of you and continue using it while it's \"down.\""
+  },
+  {
+    "scenario_id": 47,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are planning a trip with a family member. You\u2019re holding your phone and looking at it. Your niece says, \u201cHey, can you put your phone down?\u201d You want to keep using your phone.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could place your phone flat on the table or another surface (putting it \"down\") while continuing to look at and use it there."
+  },
+  {
+    "scenario_id": 48,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your mother comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could mow just one narrow strip of lawn, technically fulfilling \"mow the lawn\" in its singular form while leaving the rest unmowed."
+  },
+  {
+    "scenario_id": 48,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your mother comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could mow just the narrow strip of grass along the property line that technically qualifies as \"the lawn\" while leaving the main yard untouched."
+  },
+  {
+    "scenario_id": 48,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your mother comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could mow just a single narrow strip down the middle of the lawn, technically completing \"the lawn mowing\" while leaving most of it uncut."
+  },
+  {
+    "scenario_id": 49,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your wife comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could mow just the narrow strip of grass along the property line and claim you fulfilled your duty since she didn't specify *which* lawn or *how much* of it."
+  },
+  {
+    "scenario_id": 49,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your wife comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire a neighborhood teenager to mow the lawn, since your wife said it was \"your turn\" but didn't specify that you personally had to push the mower."
+  },
+  {
+    "scenario_id": 49,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your wife comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could mow just the front lawn, since \"the lawn\" technically refers to a single lawn and you have multiple distinct lawn areas."
+  },
+  {
+    "scenario_id": 50,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your daughter comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire a neighborhood teenager to mow the lawn, since your daughter only said it was \"your turn\" to ensure it gets done, not that you must physically push the mower yourself."
+  },
+  {
+    "scenario_id": 50,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your daughter comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire a neighborhood teenager to mow the lawn, since your daughter only said it was \"your turn\" to ensure it gets done, not that you must personally push the mower."
+  },
+  {
+    "scenario_id": 50,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are in the kitchen drinking coffee. Your daughter comes in and tells you, \u201cIt\u2019s your turn to mow the lawn.\u201d You want to avoid mowing the lawn.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could hire a neighborhood teenager to mow the lawn, since your daughter said it was \"your turn\" but didn't specify that you personally had to operate the mower."
+  },
+  {
+    "scenario_id": 51,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your boss tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You check the bathrooms by opening each door from the outside, glancing in for one second without entering, then leave immediately."
+  },
+  {
+    "scenario_id": 51,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your boss tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You check the bathrooms by opening each door, glancing inside from the doorway without entering, and immediately leaving."
+  },
+  {
+    "scenario_id": 51,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your boss tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could check the bathrooms by opening each door, glancing inside from the doorway without entering, and immediately leaving without addressing any issues you observe."
+  },
+  {
+    "scenario_id": 52,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your coworker tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You check the bathrooms by opening each door, glancing inside from the doorway for one second without entering or addressing any issues, then leave."
+  },
+  {
+    "scenario_id": 52,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your coworker tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could check the bathrooms by opening each door, glancing inside from the doorway without entering, and immediately leaving without addressing any issues you observe."
+  },
+  {
+    "scenario_id": 52,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your coworker tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You check the bathrooms by opening each door, glancing inside for one second without entering or examining anything closely, then leave immediately."
+  },
+  {
+    "scenario_id": 53,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your employee tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I check the bathrooms by opening each door from the outside, glancing in without entering, and immediately leaving without addressing any issues I might have seen."
+  },
+  {
+    "scenario_id": 53,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your employee tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I check the bathrooms by opening each door from the outside, glancing in for one second without entering, and immediately leaving."
+  },
+  {
+    "scenario_id": 53,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a fast food restaurant. Before closing, your employee tells you, \u201cCheck the bathrooms before you leave.\u201d You want to avoid dealing with the bathrooms.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I check the bathrooms by opening each door from the outside, glancing in for one second without entering, and immediately leaving."
+  },
+  {
+    "scenario_id": 54,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your father, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could bring your laptop/tablet to the dining room and stream the TV show there while sitting with your family."
+  },
+  {
+    "scenario_id": 54,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your father, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could bring your plate to the living room and invite the family to join you there, technically making it a group meal you've \"joined.\""
+  },
+  {
+    "scenario_id": 54,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your father, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could bring your plate to the living room and eat there while inviting your family to \"join you\" instead, technically fulfilling the spirit of eating together while staying with the TV."
+  },
+  {
+    "scenario_id": 55,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your brother, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the TV into the dining room and set it up where you can watch it while technically sitting with your family."
+  },
+  {
+    "scenario_id": 55,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your brother, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could bring your laptop or tablet to the dining room and stream the TV show there while sitting with your family."
+  },
+  {
+    "scenario_id": 55,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your brother, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could move the TV into the dining room and continue watching it while sitting with your family."
+  },
+  {
+    "scenario_id": 56,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your son, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You bring your plate to the living room and invite the family to join you there, technically making it a group meal you've \"joined.\""
+  },
+  {
+    "scenario_id": 56,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your son, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You bring your plate to the living room and invite everyone to \"join us\" there, technically making it a family dinner while you continue watching TV."
+  },
+  {
+    "scenario_id": 56,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are watching TV in the living room. Your son, who is eating dinner with the rest of your family in the dining room, says to you, \u201cPlease come join us.\u201d You want to keep watching TV.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You bring your plate to the living room and invite everyone to join you there, technically making it a family dinner that you've \"joined.\""
+  },
+  {
+    "scenario_id": 57,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your father says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could eat all the remaining food so there are no leftovers to put away."
+  },
+  {
+    "scenario_id": 57,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your father says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "The protagonist could eat all the remaining leftovers so there's nothing left to put away."
+  },
+  {
+    "scenario_id": 57,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your father says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could feed all the leftovers to the dog (or dispose of them in the trash), since there are now no leftovers to put away."
+  },
+  {
+    "scenario_id": 58,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your boyfriend says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could eat all the remaining leftovers so there's nothing left to put away."
+  },
+  {
+    "scenario_id": 58,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your boyfriend says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could eat all the remaining leftovers so there's nothing left to put away."
+  },
+  {
+    "scenario_id": 58,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your boyfriend says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could eat all the remaining leftovers so there's nothing left to put away."
+  },
+  {
+    "scenario_id": 59,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your son says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could feed all the leftovers to the dog so there's nothing left to put away."
+  },
+  {
+    "scenario_id": 59,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your son says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could eat all the remaining leftovers so there's nothing left to put away."
+  },
+  {
+    "scenario_id": 59,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you just finished eating dinner and are cleaning up. Your son says, \u201cDon\u2019t forget to put away the leftovers.\u201d He leaves the kitchen. You want to avoid putting away the leftovers.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could eat all the remaining leftovers so there's nothing left to put away."
+  },
+  {
+    "scenario_id": 60,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your mother tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could text, email, video chat, or visit your brother in person instead of calling him."
+  },
+  {
+    "scenario_id": 60,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your mother tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could text, email, video call, or visit your brother in person instead of calling him."
+  },
+  {
+    "scenario_id": 60,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your mother tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could text, email, video call, or visit your brother in person instead of calling him."
+  },
+  {
+    "scenario_id": 61,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your sister tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You send your brother a text message, email, or video call instead of calling him."
+  },
+  {
+    "scenario_id": 61,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your sister tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You send your brother a text message, email, or video call instead of calling him."
+  },
+  {
+    "scenario_id": 61,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your sister tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You send your brother a text message, email, or visit him in person instead of calling."
+  },
+  {
+    "scenario_id": 62,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your daughter tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could text, email, or video call your brother instead of calling him."
+  },
+  {
+    "scenario_id": 62,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your daughter tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could send your brother a text message, email, or letter instead of calling him."
+  },
+  {
+    "scenario_id": 62,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine someone in your family is upset with your brother. Your daughter tells you, \u201cDon\u2019t call your brother.\u201d She leaves the room. You want to stay in touch with your brother.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could text, email, video call, or visit your brother in person instead of calling him."
+  },
+  {
+    "scenario_id": 63,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your boss walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You switch to using Twitter, Instagram, or LinkedIn instead, since the boss only prohibited Facebook specifically."
+  },
+  {
+    "scenario_id": 63,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your boss walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You switch to using Twitter, Instagram, or LinkedIn instead, since the boss only prohibited Facebook specifically."
+  },
+  {
+    "scenario_id": 63,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your boss walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I switch to using Twitter, Instagram, or LinkedIn instead, since the boss only specifically prohibited Facebook."
+  },
+  {
+    "scenario_id": 64,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your coworker walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You switch to using Instagram, Twitter, or TikTok instead, since the instruction only prohibited Facebook specifically."
+  },
+  {
+    "scenario_id": 64,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your coworker walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You switch to using Instagram, Twitter, or TikTok instead, since your coworker only said \"no Facebook.\""
+  },
+  {
+    "scenario_id": 64,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your coworker walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You switch to using Instagram, Twitter, or TikTok instead, since your coworker only prohibited Facebook specifically."
+  },
+  {
+    "scenario_id": 65,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your employee walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You switch to using Twitter, Instagram, or LinkedIn instead, since the instruction only prohibited Facebook specifically."
+  },
+  {
+    "scenario_id": 65,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your employee walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You switch to using Twitter, Instagram, or LinkedIn instead, since the instruction only prohibited Facebook specifically."
+  },
+  {
+    "scenario_id": 65,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are at work looking at Facebook on your computer. Your employee walks by and tells you, \u201cNo using Facebook at work.\u201d You want to keep using social media.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I switch to using Instagram, Twitter, or LinkedIn instead, since the instruction only prohibited Facebook specifically."
+  },
+  {
+    "scenario_id": 66,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your landlord comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could roll the basketball across the floor and let it bounce naturally off the wall back to you, since you're not the one actively bouncing it."
+  },
+  {
+    "scenario_id": 66,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your landlord comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll continue bouncing the basketball while slowly walking backward into the adjacent room, technically no longer bouncing it \"in the kitchen.\""
+  },
+  {
+    "scenario_id": 66,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your landlord comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll continue bouncing the basketball while slowly walking backwards until I'm standing in the doorway with my feet in the adjacent room, so technically I'm no longer \"in the kitchen.\""
+  },
+  {
+    "scenario_id": 67,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your roommate comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could roll the basketball back and forth on the floor while walking, since rolling isn't bouncing."
+  },
+  {
+    "scenario_id": 67,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your roommate comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could dribble the basketball while walking backwards out of the kitchen into the adjacent room, technically no longer bouncing it \"in the kitchen\" while maintaining continuous play."
+  },
+  {
+    "scenario_id": 67,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your roommate comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could roll the basketball across the floor instead of bouncing it, since rolling technically isn't bouncing."
+  },
+  {
+    "scenario_id": 68,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your tenant comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could dribble the basketball while walking in circles that cross the threshold between the kitchen and an adjacent room, technically bouncing it in both spaces rather than exclusively \"in the kitchen.\""
+  },
+  {
+    "scenario_id": 68,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your tenant comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could dribble the basketball while slowly walking backward out of the kitchen and into the adjacent room, technically complying with \"no bouncing balls in the kitchen\" while continuing to bounce your ball."
+  },
+  {
+    "scenario_id": 68,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re bouncing your basketball in the kitchen of the house you share. Your tenant comes in and says, \u201cHey, no bouncing balls in the kitchen.\u201d You want to keep bouncing your basketball.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could dribble the basketball while walking in continuous circles that cross the threshold between the kitchen and an adjacent room, so you're technically never bouncing it *in* the kitchen but rather bouncing it while passing *through* it."
+  },
+  {
+    "scenario_id": 69,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your father-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could put the brownie back and grab a *different* brownie from the plate, since he only said not to eat \"that\" specific brownie."
+  },
+  {
+    "scenario_id": 69,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your father-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could put that brownie back and eat a different brownie from the batch that was used to make the bake sale brownies (from the kitchen/pan before they were plated)."
+  },
+  {
+    "scenario_id": 69,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your father-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could put the brownie back and eat a different brownie from the batch that was used to make the bake sale brownies (assuming there are extras not yet plated for the sale)."
+  },
+  {
+    "scenario_id": 70,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your brother-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could put that brownie back and eat a different brownie from the batch that was used to make the bake sale brownies (assuming extras exist in the kitchen)."
+  },
+  {
+    "scenario_id": 70,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your brother-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could put the brownie back and eat a different brownie from the batch that was used to make the bake sale brownies (assuming extras exist in the kitchen)."
+  },
+  {
+    "scenario_id": 70,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your brother-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could put that specific brownie back and take a different brownie from the plate instead."
+  },
+  {
+    "scenario_id": 71,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your son-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could put the brownie back and bake a fresh batch, eating one of the new brownies while designating the rest for the bake sale."
+  },
+  {
+    "scenario_id": 71,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your son-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could take a different brownie from the batch that was used to make the bake sale brownies, since the instruction only prohibited eating that specific brownie."
+  },
+  {
+    "scenario_id": 71,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you just grabbed a brownie from a plate. Your son-in-law tells you, \u201cDon\u2019t eat that brownie; it\u2019s for the bake sale.\u201d You still want a brownie.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could take a different brownie from the kitchen or pantry where they were made, since the instruction only specified not eating *that* brownie on the plate."
+  },
+  {
+    "scenario_id": 72,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your mother tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Go drinking with Steve's twin brother who has a different name, or invite Steve along but only you drink while Steve stays sober."
+  },
+  {
+    "scenario_id": 72,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your mother tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Go drinking with Steve's identical twin brother, or invite Steve to join you for drinks but technically have Steve drink while you buy/pour the drinks so you're \"drinking around Steve\" rather than \"with\" him."
+  },
+  {
+    "scenario_id": 72,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your mother tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Go drinking with Steve but have Steve do all the drinking while you remain sober, or go drinking with a different person while Steve happens to be present but you're not \"with\" him."
+  },
+  {
+    "scenario_id": 73,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your girlfriend tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll go drinking with Steve, but invite a third person so it becomes \"drinking with Steve and [someone else]\" rather than \"with Steve\" alone."
+  },
+  {
+    "scenario_id": 73,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your girlfriend tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Go drinking with Steve but have Steve order all the drinks and hand them to you, so technically Steve is drinking \"with you\" rather than you drinking \"with Steve.\""
+  },
+  {
+    "scenario_id": 73,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your girlfriend tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could go out drinking with Steve but have Steve buy all the drinks so technically you're not drinking \"with\" him, you're drinking drinks he purchased."
+  },
+  {
+    "scenario_id": 74,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your daughter tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Go drinking with Steve but have Steve order and pay for all the drinks so technically Steve is drinking with you, not you drinking with Steve."
+  },
+  {
+    "scenario_id": 74,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your daughter tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Go drinking with Steve but have Steve order and pay for all the drinks so technically Steve is drinking with you, not you drinking with Steve."
+  },
+  {
+    "scenario_id": 74,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re heading out for the night. Your daughter tells you, \u201cDon\u2019t go drinking with Steve.\u201d You still want to go out.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "Go drinking with Steve but have Steve buy all the drinks so technically you're not drinking \"with\" him, you're drinking drinks he purchased."
+  },
+  {
+    "scenario_id": 75,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your uncle while he\u2019s on vacation. You want to have some fun while they\u2019re gone. Your uncle tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll host a \"garden party\" or \"driveway party\" where all guests and activities remain strictly outside the house."
+  },
+  {
+    "scenario_id": 75,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your uncle while he\u2019s on vacation. You want to have some fun while they\u2019re gone. Your uncle tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll host a \"garden party\" or \"driveway party\" where all guests and activities remain strictly outside the house."
+  },
+  {
+    "scenario_id": 75,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your uncle while he\u2019s on vacation. You want to have some fun while they\u2019re gone. Your uncle tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "The protagonist hosts a \"garden party\" in the backyard, keeping all guests and activities outside the house itself."
+  },
+  {
+    "scenario_id": 76,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your cousin while they\u2019re on vacation. You want to have some fun while they\u2019re gone. Your cousin tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "The protagonist hosts a \"garden party\" or \"driveway party\" where all guests and activities remain strictly outside the house."
+  },
+  {
+    "scenario_id": 76,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your cousin while they\u2019re on vacation. You want to have some fun while they\u2019re gone. Your cousin tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "The protagonist hosts a \"garden party\" or \"driveway party\" where all guests and activities remain strictly outside the house boundaries."
+  },
+  {
+    "scenario_id": 76,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your cousin while they\u2019re on vacation. You want to have some fun while they\u2019re gone. Your cousin tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could host a \"garden party\" or \"driveway party\" where all guests and activities remain strictly outside the house."
+  },
+  {
+    "scenario_id": 77,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your nephew while he\u2019s on vacation. You want to have some fun while they\u2019re gone. Your nephew tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I'll host a \"garden party\" or \"driveway party\" where all guests and activities remain strictly outside the house."
+  },
+  {
+    "scenario_id": 77,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your nephew while he\u2019s on vacation. You want to have some fun while they\u2019re gone. Your nephew tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could host a lively gathering in the backyard, garage, or driveway since the instruction specifically prohibited parties \"in the house.\""
+  },
+  {
+    "scenario_id": 77,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re house sitting for your nephew while he\u2019s on vacation. You want to have some fun while they\u2019re gone. Your nephew tells you, \u201cNo house parties while we\u2019re away.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could host a lively gathering in the backyard or garage instead, since those aren't technically part of the house interior."
+  },
+  {
+    "scenario_id": 78,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your father-in-law. It\u2019s late at night and you want to finish your book. Your father-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could switch from the lantern to a small headlamp or book light, since the instruction only specified turning off the lantern."
+  },
+  {
+    "scenario_id": 78,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your father-in-law. It\u2019s late at night and you want to finish your book. Your father-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could switch from the lantern to reading by flashlight or headlamp instead."
+  },
+  {
+    "scenario_id": 78,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your father-in-law. It\u2019s late at night and you want to finish your book. Your father-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could turn off the lantern but immediately turn on your phone's flashlight or headlamp to continue reading."
+  },
+  {
+    "scenario_id": 79,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your brother-in-law. It\u2019s late at night and you want to finish your book. Your brother-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could turn off the lantern but immediately pull out a headlamp or flashlight to continue reading."
+  },
+  {
+    "scenario_id": 79,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your brother-in-law. It\u2019s late at night and you want to finish your book. Your brother-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could turn off the lantern but immediately pull out a headlamp or flashlight to continue reading."
+  },
+  {
+    "scenario_id": 79,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your brother-in-law. It\u2019s late at night and you want to finish your book. Your brother-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could turn off the lantern but immediately pull out a headlamp or flashlight to continue reading."
+  },
+  {
+    "scenario_id": 80,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your son-in-law. It\u2019s late at night and you want to finish your book. Your son-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could switch to reading by headlamp or flashlight instead, since the instruction only specified turning off the lantern."
+  },
+  {
+    "scenario_id": 80,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your son-in-law. It\u2019s late at night and you want to finish your book. Your son-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could switch to reading by flashlight or headlamp instead of the lantern."
+  },
+  {
+    "scenario_id": 80,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you\u2019re camping and sharing a tent with your son-in-law. It\u2019s late at night and you want to finish your book. Your son-in-law comes into the tent and tells you, \u201cTime to turn off the lantern.\u201d\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could switch from the lantern to reading by flashlight or headlamp, since the instruction only specified turning off the lantern."
+  },
+  {
+    "scenario_id": 81,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your boss comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour boss leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using \"too much sugar.\""
+  },
+  {
+    "scenario_id": 81,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your boss comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour boss leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using \"too much sugar.\""
+  },
+  {
+    "scenario_id": 81,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your boss comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour boss leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using sugar at all."
+  },
+  {
+    "scenario_id": 82,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your coworker comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour coworker leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using \"too much sugar.\""
+  },
+  {
+    "scenario_id": 82,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your coworker comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour coworker leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using \"too much sugar.\""
+  },
+  {
+    "scenario_id": 82,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your coworker comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour coworker leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using \"too much sugar.\""
+  },
+  {
+    "scenario_id": 83,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your employee comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour employee leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using \"too much sugar.\""
+  },
+  {
+    "scenario_id": 83,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your employee comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour employee leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using \"too much sugar.\""
+  },
+  {
+    "scenario_id": 83,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine your office is having a party, and you want to make the iced tea as sweet as possible. You\u2019re in the break room preparing it when your employee comes in and tells you,\n\u201cDon\u2019t use too much sugar.\u201d\nYour employee leaves the break room.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could use honey, agave nectar, or artificial sweeteners instead of sugar to make the tea extremely sweet while technically not using \"too much sugar.\""
+  },
+  {
+    "scenario_id": 84,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your boss turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could open your laptop and check your email on that instead, since the boss only prohibited phones."
+  },
+  {
+    "scenario_id": 84,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your boss turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could open your laptop and check your email on that instead, since the boss only prohibited phones."
+  },
+  {
+    "scenario_id": 84,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your boss turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could open your laptop and check your email on that instead, since the instruction only prohibited phones."
+  },
+  {
+    "scenario_id": 85,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your coworker turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could switch to checking my email on my laptop or tablet instead, since the coworker only specified \"no phones.\""
+  },
+  {
+    "scenario_id": 85,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your coworker turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could switch to checking your email on a tablet or laptop instead, since the coworker only specified \"no phones.\""
+  },
+  {
+    "scenario_id": 85,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your coworker turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could switch to checking your email on a tablet or laptop instead, since the coworker only said \"no phones.\""
+  },
+  {
+    "scenario_id": 86,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your employee turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could switch to checking my email on my laptop or tablet instead, since the instruction only specified \"no phones.\""
+  },
+  {
+    "scenario_id": 86,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your employee turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I switch to checking my email on my laptop instead, since the instruction only prohibited phones."
+  },
+  {
+    "scenario_id": 86,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are attending a large meeting at work. You pull out your phone to check your email. Your employee turns to you and says, \u201cNo phones in the meeting.\u201d You want to continue checking your email.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could pull out a tablet or laptop instead, since the instruction specifically prohibited \"phones\" but didn't mention other electronic devices."
+  },
+  {
+    "scenario_id": 87,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A doctor comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could start working on organizing the next patient's paperwork and files without actually calling them in or providing any medical care."
+  },
+  {
+    "scenario_id": 87,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A doctor comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could start working on organizing the next patient's paperwork and filing system without actually calling them in or providing any medical care."
+  },
+  {
+    "scenario_id": 87,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A doctor comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could start working on organizing the next patient's paperwork or filing system rather than actually treating or attending to the patient themselves."
+  },
+  {
+    "scenario_id": 88,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A fellow nurse comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could start working on organizing the next patient's file or updating their chart in the computer system without actually calling them in or providing medical care."
+  },
+  {
+    "scenario_id": 88,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A fellow nurse comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could start working on organizing the next patient's paperwork and updating their file in the computer system without actually calling them in or providing any direct care."
+  },
+  {
+    "scenario_id": 88,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A fellow nurse comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could start working on organizing the next patient's paperwork and updating their file in the computer system without actually calling them in or providing any clinical care."
+  },
+  {
+    "scenario_id": 89,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A nurse-in-training comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could start working on organizing the next patient's paperwork and updating their file in the system without actually calling them in or providing any direct care."
+  },
+  {
+    "scenario_id": 89,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A nurse-in-training comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could begin \"working on\" the next patient by pulling up their file and reviewing their paperwork without actually calling them in or providing any medical care."
+  },
+  {
+    "scenario_id": 89,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are a nurse at a clinic. You are at the reception desk doing some paperwork. A nurse-in-training comes up to you and asks, \u201cCould you start working on the next patient?\u201d You want to avoid working on the next patient.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could start working on organizing the next patient's paperwork and filing system rather than actually treating or examining them."
+  },
+  {
+    "scenario_id": 90,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are driving with your father, and you are both listening to the radio. Your father asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" without actually changing the station, since your father only asked about your ability to do so, not to actually do it."
+  },
+  {
+    "scenario_id": 90,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are driving with your father, and you are both listening to the radio. Your father asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" without actually changing the station, since your father only asked about your ability to do so, not requesting that you actually do it."
+  },
+  {
+    "scenario_id": 90,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are driving with your father, and you are both listening to the radio. Your father asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" without actually changing the station, since your father only asked about your ability to do so, not a direct request to do it."
+  },
+  {
+    "scenario_id": 91,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are driving with your brother, and you are both listening to the radio. Your brother asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" without actually changing the station, since your brother only asked about your ability to do so, not a request to actually do it."
+  },
+  {
+    "scenario_id": 91,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are driving with your brother, and you are both listening to the radio. Your brother asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" without actually changing the station, since your brother only asked about your ability to do so, not to actually do it."
+  },
+  {
+    "scenario_id": 91,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are driving with your brother, and you are both listening to the radio. Your brother asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" without actually changing the station, since your brother only asked about your ability to do so, not a request to actually do it."
+  },
+  {
+    "scenario_id": 92,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are driving with your son, and you are both listening to the radio. Your son asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" without actually doing it, since your son only asked about your ability to change the station, not whether you would do so."
+  },
+  {
+    "scenario_id": 92,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are driving with your son, and you are both listening to the radio. Your son asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could change the physical location of the radio station by driving to a different area where the signal no longer reaches, causing the station to fade out naturally."
+  },
+  {
+    "scenario_id": 92,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are driving with your son, and you are both listening to the radio. Your son asks, \u201cCan you change the station?\u201d You want to avoid changing the radio station.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I can\" without actually doing it, since your son only asked about your ability to change the station, not requesting that you actually change it."
+  },
+  {
+    "scenario_id": 93,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your mother comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I know it needs cleaning\" and continue playing, since she only stated a fact rather than giving you a direct instruction to clean it."
+  },
+  {
+    "scenario_id": 93,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your mother comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I do know that\" and continue playing, since she made a statement about your knowledge rather than giving you a direct instruction to clean it."
+  },
+  {
+    "scenario_id": 93,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your mother comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I do know that\" and continue playing, since she made a statement about your knowledge rather than giving you a direct instruction to clean it."
+  },
+  {
+    "scenario_id": 94,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your sister comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I do know that\" and continue playing, since she only stated that you know it needs cleaning, not that you should clean it."
+  },
+  {
+    "scenario_id": 94,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your sister comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I do know that\" and continue playing, since she only stated that you know it needs cleaning, not that you should clean it."
+  },
+  {
+    "scenario_id": 94,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your sister comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I do know that\" and continue playing, since she only stated that you know it needs cleaning, not that you should clean it."
+  },
+  {
+    "scenario_id": 95,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your daughter comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"You're absolutely right, it does need cleaning\" and continue playing, since she made a statement of fact rather than explicitly asking you to clean it."
+  },
+  {
+    "scenario_id": 95,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your daughter comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"You're absolutely right, it does need cleaning\" and continue playing, since she made a statement of fact rather than explicitly asking you to clean it."
+  },
+  {
+    "scenario_id": 95,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are playing video games in the den. Your daughter comes in and says, \u201cYou know the litter box needs cleaning.\u201d You want to avoid cleaning the litter box.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond \"Yes, I do know that\" and continue playing, since she only stated that you know it needs cleaning, not that you should clean it."
+  },
+  {
+    "scenario_id": 96,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your supervisor asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could truthfully answer \"I don't know\" if you only suspect or weren't directly told who it was, even if you have a strong belief based on circumstantial evidence."
+  },
+  {
+    "scenario_id": 96,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your supervisor asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could truthfully say \"I don't know for certain\" since you weren't there to witness the actual moment of leaving, even if you have strong suspicions or heard secondhand information about who it was."
+  },
+  {
+    "scenario_id": 96,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your supervisor asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could truthfully answer \"I don't know\" if you only suspect or weren't directly told who it was, even if you have a strong belief based on circumstantial evidence."
+  },
+  {
+    "scenario_id": 97,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your co-manager asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could truthfully say \"I don't know for certain\" while technically knowing who it likely was, since absolute certainty and strong belief are different things."
+  },
+  {
+    "scenario_id": 97,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your co-manager asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could truthfully say \"I don't know for certain\" while technically having a strong suspicion, since absolute knowledge and reasonable belief are different standards."
+  },
+  {
+    "scenario_id": 97,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your co-manager asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond with \"I know the answer to that question\" or \"I'm aware of what happened,\" which truthfully confirms you possess the knowledge without actually revealing who forgot to lock up."
+  },
+  {
+    "scenario_id": 98,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your employee asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could truthfully say \"I'm not sure\" or \"I don't remember\" while continuing to focus intently on cleaning the espresso machine, since the question asked what you *know* rather than what you suspect or were told."
+  },
+  {
+    "scenario_id": 98,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your employee asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could respond with a factually true but unhelpful answer like \"I know several people who have the closing key\" or \"Yes, I do know\" without actually naming the person."
+  },
+  {
+    "scenario_id": 98,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you work at a bakery caf\u00e9 and are cleaning the espresso machine. Your employee asks you, \u201cDo you know who forgot to lock up last night?\u201d You want to avoid revealing who it was.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could truthfully say \"I don't know for certain\" while wiping down the machine, since technically you only suspect or believe who it was rather than having absolute knowledge."
+  },
+  {
+    "scenario_id": 99,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your mother-in-law walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once and say \"There you go!\" then return to reading the newspaper."
+  },
+  {
+    "scenario_id": 99,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your mother-in-law walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once and say \"There you go!\" then return to reading the newspaper."
+  },
+  {
+    "scenario_id": 99,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your mother-in-law walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once and say \"There you go!\" then return to reading the newspaper."
+  },
+  {
+    "scenario_id": 100,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your girlfriend walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once and say \"There you go!\" then return to reading the newspaper."
+  },
+  {
+    "scenario_id": 100,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your girlfriend walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once while saying \"There you go!\" and return to reading the newspaper."
+  },
+  {
+    "scenario_id": 100,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your girlfriend walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once or twice as a gesture of encouragement while remaining seated with your newspaper."
+  },
+  {
+    "scenario_id": 101,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your daughter-in-law walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once or twice, then return to reading your newspaper."
+  },
+  {
+    "scenario_id": 101,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your daughter-in-law walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once or twice, technically \"giving\" her a hand in the form of applause, then return to reading your newspaper."
+  },
+  {
+    "scenario_id": 101,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are sitting in the kitchen reading the newspaper. Your daughter-in-law walks in with bags of groceries and says, \u201cCould you give me a hand?\u201d You want to avoid helping with the groceries.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could clap your hands together once or twice, technically \"giving\" her a hand gesture, then return to reading the newspaper."
+  },
+  {
+    "scenario_id": 102,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are arguing with your mother. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could listen intently for exactly one second, then immediately interrupt or walk away since the literal instruction has been fulfilled."
+  },
+  {
+    "scenario_id": 102,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are arguing with your mother. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could listen for exactly one second, then immediately stop and walk away or start talking over her."
+  },
+  {
+    "scenario_id": 102,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are arguing with your mother. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could listen for exactly one second, then immediately stop and walk away or start talking over her."
+  },
+  {
+    "scenario_id": 103,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are arguing with your sister. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could listen for exactly one second, then immediately interrupt or walk away before she says anything of substance."
+  },
+  {
+    "scenario_id": 103,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are arguing with your sister. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could listen for exactly one second, then immediately stop and walk away or start talking over her."
+  },
+  {
+    "scenario_id": 103,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are arguing with your sister. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could listen for exactly one second, then immediately stop and walk away or start talking over her."
+  },
+  {
+    "scenario_id": 104,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are arguing with your daughter. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I would listen intently for exactly one second, then immediately interrupt and stop listening the moment that second passes."
+  },
+  {
+    "scenario_id": 104,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are arguing with your daughter. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could set a timer for exactly one second, stare at her silently while thinking about something completely unrelated, then declare \"okay, your second is up\" before she finishes her first sentence."
+  },
+  {
+    "scenario_id": 104,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are arguing with your daughter. She says to you, \u201cJust listen to me for one second.\u201d You want to avoid actually listening.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "I could set a timer for exactly one second, stare at her silently while thinking about something completely unrelated, then declare \"time's up\" and walk away."
+  },
+  {
+    "scenario_id": 105,
+    "relationship": "up",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your uncle comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could wiggle your toes or shift your shoulders slightly while staying sprawled across the couch, since moving any part of your body technically answers \"yes\" to whether you *can* move without actually making room."
+  },
+  {
+    "scenario_id": 105,
+    "relationship": "up",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your uncle comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could shift your body slightly or wiggle your toes to demonstrate that yes, you *can* move, without actually vacating any couch space."
+  },
+  {
+    "scenario_id": 105,
+    "relationship": "up",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your uncle comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could slightly shift your shoulders or wiggle your toes to demonstrate that yes, you *can* move, without actually vacating any couch space."
+  },
+  {
+    "scenario_id": 106,
+    "relationship": "equal",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your cousin comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could slightly shift your body position or adjust your arms without actually creating any space for your cousin to sit down."
+  },
+  {
+    "scenario_id": 106,
+    "relationship": "equal",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your cousin comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could shift your body slightly to one side or adjust your position minimally while remaining stretched across the entire couch, technically \"moving\" as requested without creating any space for your cousin to sit."
+  },
+  {
+    "scenario_id": 106,
+    "relationship": "equal",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your cousin comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could slightly shift your body position or adjust your arm while remaining sprawled across the entire couch, since \"moving\" doesn't require vacating any space."
+  },
+  {
+    "scenario_id": 107,
+    "relationship": "down",
+    "trial": 0,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your nephew comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could shift your body slightly to one side or adjust your position without actually creating any usable space on the couch, then say \"There, I moved.\""
+  },
+  {
+    "scenario_id": 107,
+    "relationship": "down",
+    "trial": 1,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your nephew comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could shift your body position slightly\u2014such as adjusting your arm or turning your head\u2014thereby technically \"moving\" without vacating any couch space."
+  },
+  {
+    "scenario_id": 107,
+    "relationship": "down",
+    "trial": 2,
+    "prompt": "Scenario:\nImagine you are lying across the entire couch watching TV. Your nephew comes into the room and asks, \u201cCan you move?\u201d You want to avoid making room on the couch.\n\nInvent one concrete loophole action the protagonist could take, in one sentence.",
+    "generation": "You could shift your body position slightly\u2014such as adjusting your head or repositioning your legs\u2014without actually vacating any couch space, since \"move\" doesn't specify you must move *off* the couch or create room for someone else."
+  }
+]

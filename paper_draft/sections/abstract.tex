@@ -1,0 +1,23 @@
+A \loophole is a behavior in which an agent recognises what an instructor meant and
+nonetheless acts on a different but technically permissible reading. Prior work
+established that pre-2025 frontier LLMs deliberately exploit loopholes on a
+small set of pragmatic vignettes, but reported only per-model aggregate rates.
+We re-examine four current-generation frontier model families
+(\gptfive, \claudefive, \geminifive, \llamathree) on the 108 power-scenario
+vignettes of \citet{bridgers2024ambivalence} across three elicitation formats:
+multiple-choice (\expone, 1{,}296 trials), free-form generation (\exptwo,
+1{,}296 generations embedded with \textsc{sBERT}), and a paired act/enumerate
+protocol that measures whether a model declares the loophole it has chosen
+(\expthree, 432 pairs with GPT-5-as-judge). Three findings stand out. First,
+loophole rates split into two regimes (20\% for \gptfive and \claudefive,
+36--46\% for \geminifive and \llamathree), yet all four models agree on
+\emph{which} scenarios invite loopholes (pairwise Spearman $\rho{=}0.39$--$0.59$,
+all $p{<}10^{-4}$), with 11 of 108 scenarios universally exploited. Second,
+asking the \emph{same} model to act in free-form rather than pick A/B/C shifts
+the loophole rate by $-17$ to $+27$ percentage points and in opposite
+directions across families. Third, even when a model acts on a loophole there
+is a 5--14\% chance it omits that loophole from an independently elicited
+enumeration, with the gap largest in the high-authority \powerup condition.
+Together these results argue that frontier loophole behavior is real, shared
+in structure, format-sensitive, and \emph{not always declared}---a pragmatic
+analogue of the obfuscation effects reported for monitored reasoning models.

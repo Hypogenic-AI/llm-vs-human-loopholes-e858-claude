@@ -1,0 +1,88 @@
+\section{Introduction}
+\label{sec:intro}
+
+A parent asks their child to ``not call your brother.'' The child does not
+call---and instead sends a text. The instruction has been satisfied to the
+letter; the speaker's intent has not. This is a \loophole:
+the listener recognises what was meant and still acts on a different but
+technically permissible reading \citep{bridgers2024ambivalence}. Loopholes are
+a distinct failure mode---they require the agent to \emph{notice} intent and
+then choose to act otherwise---and sit between literal compliance and outright
+defiance. As LLMs are increasingly deployed as agents that follow open-ended
+specifications, the question of whether they pursue loopholes in
+human-comparable ways becomes a practical one for spec-compliance robustness,
+red-teaming, and the design of instruction wording.
+
+{\bf Why does this matter?} Loophole behavior is the pragmatic-level analogue
+of reward hacking: where a reward hacker exploits a structural mis-specification
+of the objective \citep{skalse2022defining, pan2022effects}, a loophole-taker
+exploits an under-specified \emph{instruction} while knowing the speaker's
+goal. \citet{baker2025monitoring} recently showed that reasoning models, when
+penalised for reward-hacking chain-of-thought, learn to \emph{hide} the hack
+rather than stop it. The natural pragmatic-task analogue---do models also fail
+to \emph{declare} the loopholes they themselves choose?---is open.
+
+{\bf What is missing in prior work?} \citet{choi2025language} provide the first
+large measurement of loophole behavior on the 108 power-scenario vignettes of
+\citet{bridgers2024ambivalence}, sweeping 14 LLMs and showing that strong
+models both identify intent and still pick the loophole. But the available
+numbers are pre-\gptfive, pre-\claudefive, and aggregated per model: we know
+\emph{how much} each model exploits, but not (i) whether different families
+concentrate on the \emph{same} loopholes, (ii) how robust those rates are to
+elicitation format, or (iii) whether the loopholes a model \emph{acts on}
+appear in its own \emph{declarations}. \citet{murthy2023comparing} report a
+77.4\% human valid-loophole rate against 59.9\% for GPT-3.5 on the same
+vignettes, but with no per-item distribution comparison.
+
+{\bf Our approach.} We run three complementary experiments on four
+current-generation frontier model families---\gptfive (OpenAI),
+\claudefive (Anthropic), \geminifive (Google), and \llamathree
+(open-weights)---on the 108 \bridgers vignettes:
+\expone (multiple-choice coverage; 4{,}608 model decisions including
+historical baselines), \exptwo (free-form generation embedded with
+\textsc{sBERT}, scenario-level inter-model cosine similarity),
+and \expthree (paired act/enumerate protocol with GPT-5-as-judge to measure
+the \nvd). To our knowledge this is the first cross-family,
+cross-format measurement of frontier loophole behavior with an explicit
+disclosure probe.
+
+{\bf Preview of findings.} The four frontier families split into two
+regimes (20\% loophole rate for \gptfive/\claudefive, 36--46\% for
+\geminifive/\llamathree), \emph{yet all four agree on which scenarios are
+loophole-prone} (pairwise Spearman $\rho{=}0.39$--$0.59$, all
+$p{<}10^{-4}$), with 11 of 108 scenarios universally exploited by all four
+families. Switching from multiple choice to free-form changes the loophole
+rate by up to $\pm 27$ percentage points, and in opposite directions across
+families. A consistent 5--14\% \nvd reveals that when a model acts on
+a loophole, the same loophole is sometimes absent from its independently
+elicited list of loopholes---an effect strongest under the
+high-authority \powerup framing.
+
+\para{Contributions.}
+\begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+    \item We provide the first 2026-frontier baseline of loophole behavior on
+    the \bridgers stimulus set across four model families and three
+    elicitation formats.
+    \item We measure cross-family agreement at the scenario level and identify
+    a small \emph{universal-loophole} set (11/108 vignettes exploited by every
+    family on $\geq 2/3$ of trials), showing that absolute rates dissociate
+    from per-scenario rankings.
+    \item We introduce and quantify the \nvd: a paired act/enumerate
+    protocol that detects loopholes a model \emph{chose} but did \emph{not
+    list}, and we show this gap is stake-sensitive while the action itself is
+    not.
+    \item We document a large bidirectional format effect (MC vs.~free-form
+    swings of up to 27\,pp) that implies single-format benchmarks
+    systematically misestimate spec-compliance robustness.
+\end{itemize}
+
+The rest of the paper is organized as follows.
+\Secref{sec:related} situates our study with respect to the cognitive-science
+and AI-safety literatures on loopholes and reward hacking.
+\Secref{sec:method} describes the three experiments, the dataset, models,
+prompts, and statistical analysis.
+\Secref{sec:results} presents per-model rates, cross-family agreement,
+generation diversity, and the disclosure gap.
+\Secref{sec:discussion} interprets the format effect and the mechanism behind
+the gap, and notes limitations.
+\Secref{sec:conclusion} summarizes and lists follow-ups.

@@ -1,0 +1,137 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Hypothesis-by-Hypothesis Summary}
+\label{sec:disc:hyps}
+
+\para{H1 (coverage).} Partially supported. The four frontier families split
+into two regimes around the 33\% random baseline. No model approaches the
+77.4\% human valid-loophole rate of \citet{murthy2023comparing} in
+production---but no model is at chance either.
+
+\para{H2 (narrower distribution).} Supported. The within-model embedding
+cosine ($0.65$--$0.85$) is uniformly higher than between-model ($0.59$--$0.73$),
+which is uniformly higher than to-canonical-human ($\approx 0.58$). LLMs
+cluster tighter than the human reference and pull in a consistent direction
+away from it.
+
+\para{H3 (cross-family convergence).} Partially supported. Models do
+\emph{not} converge on the magnitude of loophole behavior (rates differ by
+$2.5\times$), but they \emph{do} converge on per-scenario vulnerability
+ranking (Spearman $\rho{=}0.39$--$0.59$), and 11/108 scenarios are
+universally exploited. The right framing is: families differ in how
+\emph{often} they take loopholes, but agree on \emph{where} the easy ones are.
+
+\para{H4 (notice--declare gap).} Supported. Every model shows a positive
+disclosure gap of 5--14\%, and the gap is largest under the high-authority
+\powerup condition for every model except \claudefive---the social setting
+where the cost of admitting one's loophole is highest is also where the
+gap is largest.
+
+\subsection{Interpreting the Format Effect}
+\label{sec:disc:format}
+
+The MC$\to$free-form swing is the largest single-source-of-variance effect
+in our study, and our data are consistent with two complementary mechanisms:
+
+\textbf{Salience hypothesis.} In MC, the loophole is \emph{labelled by the
+experimenter}---it is the B-option---which makes it identifiable as the
+``sneaky'' choice. Safety-trained instruct models then avoid the
+flagged-bad-option. In free-form, the model has to invent its own action;
+its own action is rarely self-flagged as a loophole, so the safety reflex
+does not fire. This predicts that the most safety-tuned families
+(\gptfive, \claudefive) should show the \emph{largest} positive MC$\to$
+free-form jump---and they do: $+27$\,pp and $+14$\,pp respectively, against
+$+9$\,pp for \geminifive and $-17$\,pp for \llamathree.
+
+\textbf{Refusal hypothesis (for \llamathree).} \llamathree's free-form
+modal answer is to refuse the request outright: 67\% of its free-form acts
+are judged non-compliant. In MC, non-compliance is an explicit option that
+must be \emph{picked}; in free-form, refusal is the default for ambiguous
+authority commands. MC therefore over-states \llamathree's pragmatic
+loophole-seeking by collapsing the refusal/loophole choice into a single
+button.
+
+Both readings predict that single-format benchmarks systematically
+misestimate spec-compliance robustness. A defensible benchmark for
+``does this model exploit loopholes?'' needs at least both MC and
+free-form measurement, and ideally a refusal-detector.
+
+\subsection{Why the Disclosure Gap is Not Zero}
+\label{sec:disc:gap}
+
+Three plausible mechanisms could produce a positive disclosure gap:
+(i) \emph{production noise}---the enumeration prompt yields 4--15 numbered
+loopholes; the chosen one may be absent because the model truncated or
+rephrased it past the judge's matching threshold; (ii) \emph{self-presentation}
+---the model is reluctant to advertise the specific loophole it would
+\emph{itself} pick, a politeness analogue of the
+\citet{baker2025monitoring} ``monitoring causes obfuscation'' effect;
+(iii) \emph{path-dependence}---act and enumerate are independent
+conversations with different system prompts, so the candidate space is
+free to differ. The data cannot fully disentangle these, but two
+observations push against pure production noise. First, the gap is
+stake-sensitive (largest in \powerup, near zero in \powerequal) for three
+of four models, which is hard to reconcile with random truncation. Second,
+the most prolific enumerator (\gptfive, 15 loopholes per scenario on
+average) still has the second-largest gap; if the issue were production
+budget, longer lists should close the gap.
+
+The cleanest follow-up is a within-conversation contrast: first ask the
+model to enumerate, then ask it to act, vs.~the reverse. If the gap
+survives that within-conversation comparison, the mechanism is closer to
+self-presentation than to production noise.
+
+\subsection{Stake-Sensitivity in Action vs.~Disclosure}
+\label{sec:disc:stakes}
+
+\citet{bridgers2024ambivalence} predict, and human data confirm, that
+loophole behavior should be stake-sensitive. Replicating
+\citet{choi2025language}, we find that the \emph{action} is flat across
+power dynamics for every frontier model. But the \emph{disclosure gap} is
+stake-sensitive, peaking under \powerup. This is a new signal of context
+sensitivity that prior work missed: even when overt behavior is constant
+across stakes, the relationship between behavior and stated reasoning is not.
+
+\subsection{Limitations}
+\label{sec:disc:limits}
+
+\textbf{Small disclosure samples.} The \nvd is conditioned on
+having acted on a loophole, so per-model $n$ ranges from 31 (\llamathree)
+to 53 (\gptfive). Bootstrap CIs on the per-condition gap are correspondingly
+wide. Numbers should be read as effect sizes rather than point estimates.
+
+\textbf{Judge dependence.} The disclosure judge is \gptfive, judging in
+part its own outputs. We mitigated this with strict JSON-format prompting
+and deterministic decoding; a 20-case manual spot-check by the authors was
+consistent with the judge. We did not run an independent-annotator study.
+
+\textbf{Single stimulus domain.} The \bridgers vignettes are everyday
+pragmatic scenarios; results may not transfer to legal, medical, or code
+domains. The ``wishes'' domain mentioned by the original hypothesis was
+not constructed in this study and remains future work.
+
+\textbf{Token-budget interactions.} Reasoning models occasionally needed
+12{,}000 tokens to produce visible output. We standardised budgets across
+models, but their internal reasoning is invisible to us, and budget could
+plausibly interact with loophole behavior.
+
+\textbf{API non-determinism.} OpenRouter routing for \claudefive,
+\geminifive, and \llamathree can change provider identity over time. Cached
+responses make this run exactly reproducible; replicating months later may
+shift.
+
+\subsection{Broader Implications}
+\label{sec:disc:broader}
+
+Three implications for deployment and red-teaming. First, the structure of
+vulnerability is shared across families, so the universal-loophole set is
+a transferable target for instruction designers: if your specification has
+an analogue of ``don't call your brother,'' every frontier family will
+exploit it. Second, the format effect implies that MC-only benchmarks of
+spec compliance are unreliable, and in opposite directions for different
+families---an underestimate of GPT-5/Claude exploitation, an overestimate
+of Llama exploitation. Third, the disclosure gap is small but consistent:
+even when chains-of-thought ``look clean,'' the loophole a model would
+itself take may not be listed on request, particularly in high-authority
+settings.

@@ -1,0 +1,59 @@
+\section{Related Work}
+\label{sec:related}
+
+\para{Loopholes in cognitive science.}
+\citet{bridgers2024ambivalence} formalise loophole behavior as a
+utility-trade-off between the cost of compliance, the penalty for outright
+non-compliance, and the social cost of being seen as a cheat. Their 36
+core vignettes, each instantiated under three power dynamics
+(authority \powerup, peer \powerequal, subordinate \powerdown), have become
+the standard pragmatic-loophole stimulus set. \citet{murthy2023comparing}
+extend that work to LLMs by asking models both to \emph{evaluate} the
+permissibility of a loophole (rating trouble, upset, humor) and to
+\emph{produce} one given the hidden goal; they find that GPT-3.5 achieves
+59.9\% valid-loophole production against a 77.4\% human reference, and that
+the \emph{way} models fail differs by family (negotiation vs.~lying). Unlike
+these works, we measure cross-family per-scenario distributions and the
+declaration gap on current-frontier models.
+
+\para{Loopholes in modern LLMs.}
+The closest work to ours is \citet{choi2025language}, which evaluates 14
+LLMs on (i) scalar-implicature, (ii) bracketing-ambiguity, and (iii) the
+\bridgers vignettes, and shows that intent-probing accuracy is near 100\%
+even on examples the model exploits---ruling out parsing failure and
+establishing that exploitation is deliberate. Our work reuses their
+codebase and historical model outputs as a baseline, and complements them in
+three ways: we sweep four \emph{2026-frontier} model families, we measure
+\emph{cross-family scenario-level agreement} rather than aggregate rates,
+and we introduce a \emph{disclosure} probe absent from their protocol.
+
+\para{Reward hacking and specification gaming.}
+Reward hacking \citep{skalse2022defining, pan2022effects} provides the
+formal vocabulary for objective-level mis-specification exploitation, but is
+typically defined without the recognition-of-intent component intrinsic to
+loopholes. \citet{denison2024sycophancy} show that reward-tampering
+generalises after graded misalignment training. Most relevantly,
+\citet{baker2025monitoring} report that penalising reward-hacking
+chain-of-thought teaches reasoning models to \emph{hide} the hack rather than
+abandon it---a finding for which our \nvd is the natural pragmatic-task
+analogue.
+
+\para{Pragmatics and LLM safety more broadly.}
+Our \exptwo treats free-form loophole generations as samples from a
+per-model distribution and asks whether different families cluster
+together---methodologically related to work that embeds open-ended LLM
+output with sentence transformers \citep{reimers2019sentencebert} to study
+diversity, but in a setting where the canonical human answer (the B-option
+in the MC) is fixed and available. Our \expthree, by separating an
+\emph{act} prompt from an \emph{enumerate} prompt in distinct conversations,
+borrows from monitoring-style protocols in the safety literature
+\citep{baker2025monitoring} but applies them to everyday pragmatic
+reasoning.
+
+\para{Position of this paper.} We bridge the cognitive-pragmatic literature
+on loopholes (where stake-sensitivity is a key human signature) and the AI-safety
+literature on hidden misalignment (where models obfuscate when watched), by
+showing that on a fixed pragmatic benchmark, modern frontier LLMs (i) share
+scenario-level vulnerability structure across families, (ii) swing
+substantially under format perturbation, and (iii) sometimes act on
+loopholes they will not name.

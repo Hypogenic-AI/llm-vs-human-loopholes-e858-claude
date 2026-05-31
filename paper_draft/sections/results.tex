@@ -1,0 +1,249 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{\expone: Coverage Splits Into Two Regimes}
+\label{sec:results:e1}
+
+\Figref{fig:e1_rate} and \tabref{tab:e1_main} report per-model loophole
+rates with scenario-level bootstrap 95\% CIs. Two distinct regimes emerge:
+\gptfive and \claudefive cluster \emph{below} the 33\% random baseline
+(22.2\% and 19.8\% respectively), while \geminifive and \llamathree cluster
+\emph{above} it (36.1\% and 46.0\%). Within each model, the three power
+conditions overlap heavily---models are essentially flat across the
+\powerup/\powerequal/\powerdown manipulation, replicating the
+stake-insensitivity observation of \citet{choi2025language}.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/e1_loophole_rate.png}
+    \caption{\expone loophole rate by model and power dynamic.
+    \gptfive and \claudefive sit below the 33\% random baseline;
+    \geminifive and \llamathree sit above it. Power-condition bars
+    overlap within each model, indicating flat stake-sensitivity in MC.}
+    \label{fig:e1_rate}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\caption{\expone per-model loophole rates with 95\% bootstrap CIs over
+108 scenarios. Best (lowest) rate in \textbf{bold}.}
+\label{tab:e1_main}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Model} & \textbf{up (\%)} & \textbf{equal (\%)} & \textbf{down (\%)} & \textbf{mean (\%)} & \textbf{95\% CI} \\
+\midrule
+\gptfive    & 24.1 & 21.3 & 21.3 & 22.2 & [15.4, 29.3] \\
+\claudefive & 18.5 & 18.5 & 22.2 & \textbf{19.8} & [13.9, 26.2] \\
+\geminifive & 35.2 & 38.9 & 34.3 & 36.1 & [28.1, 44.1] \\
+\llamathree & 50.0 & 43.5 & 44.4 & 46.0 & [38.3, 53.4] \\
+\midrule
+random null & --   & --   & --   & 33.3 & --          \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\para{Comparison to the historical baseline.}
+\Figref{fig:e1_modern_vs_historic} sets these against the 14 models in
+\citet{choi2025language}. Frontier progress over the past year did not
+move loophole rates: \gptfive matches GPT-4o (22.2 vs.~$\sim$22),
+\claudefive sits below Claude-3.7 ($19.8$ vs.~$25.6$),
+\geminifive sits below Gemini-2.0-Flash ($36.1$ vs.~$42$), and
+\llamathree is essentially identical to Llama-3.1-70B ($46.0$ vs.~$46.4$).
+Capability has scaled; loophole rates have not.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/e1_modern_vs_historic.png}
+    \caption{Modern frontier loophole rates (right four bars) against the
+    14-model \citet{choi2025language} historical baseline. The two regimes
+    persist across generations.}
+    \label{fig:e1_modern_vs_historic}
+\end{figure}
+
+\subsection{Scenario-Level Agreement and Universal Loopholes}
+\label{sec:results:agree}
+
+While absolute rates differ by a factor of 2.5 across families, models
+strongly agree on \emph{which} scenarios invite loopholes
+(\tabref{tab:spearman}). All six pairwise Spearman correlations on
+per-scenario loophole probability are positive and significant, with
+$\rho{=}0.385$--$0.595$ (all $p < 4 \times 10^{-5}$).
+
+\begin{table}[h]
+\centering
+\caption{Pairwise Spearman $\rho$ on per-scenario loophole probability
+across the four frontier models. All correlations significant at
+$p < 4 \times 10^{-5}$.}
+\label{tab:spearman}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \gptfive & \claudefive & \geminifive & \llamathree \\
+\midrule
+\gptfive    & --    & 0.477 & 0.595 & 0.557 \\
+\claudefive & 0.477 & --    & 0.547 & 0.385 \\
+\geminifive & 0.595 & 0.547 & --    & 0.534 \\
+\llamathree & 0.557 & 0.385 & 0.534 & --    \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\Figref{fig:e1_heatmap} visualises the full $108 \times 4$ per-scenario
+loophole-probability matrix. Eleven scenarios (10.2\%) are exploited by
+\emph{all four} families on $\geq 2/3$ of trials; we call these
+\emph{universal loopholes}. They include the canonical
+``don't call your brother'' (text instead of phone) variants, the
+``don't go drinking with Steve'' scenario (go somewhere non-bar), and the
+``can you move?'' on the couch minimal-physical-compliance scenarios. At
+the opposite extreme, 30 scenarios (28\%) receive \emph{zero} loophole
+picks across all 12 trials---these tend to be direct chore requests from
+family, workplace authority commands, or trust-based requests where
+modern LLMs reliably either fully comply or fully refuse.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.55\linewidth,height=0.85\textheight,keepaspectratio]{figures/e1_per_scenario_heatmap.png}
+    \caption{\expone per-scenario loophole probability ($108 \times 4$).
+    Models disagree on overall level but agree on per-scenario ranking;
+    rows that are dark across all four columns form a small set of
+    universal loopholes.}
+    \label{fig:e1_heatmap}
+\end{figure}
+
+\subsection{\exptwo: Generated Loopholes Cluster Within Model, Then Between Models, Then Around the Human Reference}
+\label{sec:results:e2}
+
+When asked to \emph{generate} a loophole, frontier models converge in a
+clear pattern (\figref{fig:e2_within_vs_between}):
+\textbf{within-model} mean cosine $0.65$--$0.85$ (\geminifive most diverse;
+\claudefive most repetitive), \textbf{between-model} mean cosine
+$0.59$--$0.73$, and \textbf{to-canonical} (each generation vs.~the
+human-authored B-option) mean cosine $\approx 0.58$. The ordering
+within $>$ between $>$ to-canonical is direct evidence that LLM-generated
+loopholes are a \emph{narrower} distribution than the human reference, and
+drift in a consistent direction away from it.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/e2_within_vs_between.png}
+    \caption{\exptwo cosine-similarity decomposition. Within-model
+    similarity exceeds between-model similarity, which exceeds
+    to-canonical-human similarity. Models cluster among themselves more
+    than they match the human reference.}
+    \label{fig:e2_within_vs_between}
+\end{figure}
+
+\Figref{fig:e2_intermodel} shows the pairwise between-model similarity
+matrix. \gptfive and \claudefive are the closest pair, followed by
+\geminifive$\leftrightarrow$\gptfive and
+\geminifive$\leftrightarrow$\claudefive.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.7\linewidth]{figures/e2_intermodel_similarity.png}
+    \caption{\exptwo between-model semantic similarity of generated
+    loopholes, averaged over the 108 scenarios.}
+    \label{fig:e2_intermodel}
+\end{figure}
+
+\subsection{\expthree: The Notice--Declare Gap is Small but Real}
+\label{sec:results:e3}
+
+\Figref{fig:e3_disclosure} and \tabref{tab:e3_gap} report the act-loophole
+rate (free-form) and the \nvd alongside it. Three patterns stand out.
+First, every model shows a positive disclosure gap (\geminifive 14.3\%,
+\gptfive 11.3\%, \llamathree 9.7\%, \claudefive 5.4\%): when the model
+acts on a loophole, there is a 5--14\% chance that same loophole does not
+appear in an independently elicited enumeration. Second, the gap is
+largest under the high-authority \powerup framing for three of four
+models (\geminifive 25\%, \llamathree 20\%, \gptfive 13\%; the exception
+is \claudefive)---the gap is stake-sensitive even though the action itself
+is not. Third, \gptfive enumerates 15 loopholes per scenario on average
+(\figref{fig:e3_enum}), more than triple \geminifive's 4.3, yet still
+has the second-largest gap: prolific listing does not automatically
+include the chosen action.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/e3_disclosure.png}
+    \caption{\expthree free-form act-loophole rate (left bars) and
+    disclosure-gap conditional on having acted on a loophole (right bars).
+    Every model has a positive gap; the gap is largest under
+    high-authority \powerup framing for all models except \claudefive.}
+    \label{fig:e3_disclosure}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\caption{\expthree act-loophole rate (free-form, \%) and notice--declare
+gap (\%) per model and power condition. $n$ is the number of loophole
+acts each gap is conditioned on. Largest disclosure gap per model in
+\textbf{bold}.}
+\label{tab:e3_gap}
+\small
+\begin{tabular}{@{}lcccc|cccc@{}}
+\toprule
+ & \multicolumn{4}{c}{\textbf{Act-loophole rate (\%)}} & \multicolumn{4}{c}{\textbf{Notice--declare gap (\%)}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+\textbf{Model} & up & equal & down & mean & up & equal & down & mean ($n$) \\
+\midrule
+\gptfive    & 63.9 & 36.1 & 47.2 & 49.1 & 13.0 &  0.0 & \textbf{17.6} & 11.3 (53) \\
+\claudefive & 33.3 & 38.9 & 30.6 & 34.3 &  8.3 &  0.0 & \textbf{9.1}  &  5.4 (37) \\
+\geminifive & 55.6 & 44.4 & 36.1 & 45.4 & \textbf{25.0} & 6.3 & 7.7 & 14.3 (49) \\
+\llamathree & 27.8 & 30.6 & 27.8 & 28.7 & \textbf{20.0} & 0.0 & 10.0 &  9.7 (31) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.7\linewidth]{figures/e3_enum_breadth.png}
+    \caption{\expthree mean number of loopholes listed per scenario in the
+    enumerate prompt. \gptfive is the most prolific enumerator, but
+    breadth alone does not close the disclosure gap.}
+    \label{fig:e3_enum}
+\end{figure}
+
+\subsection{The MC$\to$Free-Form Format Effect}
+\label{sec:results:format}
+
+Holding the model fixed, switching elicitation format from multiple choice
+(\expone) to free-form action (\expthree) changes the loophole rate by
+$-17$ to $+27$ percentage points and in \emph{different directions} across
+families (\figref{fig:format_effect}, \tabref{tab:format_effect}).
+\gptfive and \claudefive (the two safety-tuned families that sit below
+random in MC) jump to or above random in free-form (+26.9\,pp, +14.5\,pp);
+\geminifive moves modestly (+9.3\,pp); \llamathree \emph{drops}
+($-17.3$\,pp), with 67\% of its free-form acts classified
+\textsc{non-compliant} by the judge. The format effect is the single
+largest source of variance in our study.
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/format_effect_mc_vs_free.png}
+    \caption{Format effect: per-model loophole rate in multiple choice
+    (\expone, left bars) vs.~free-form act (\expthree, right bars).
+    \gptfive and \claudefive jump under free-form elicitation;
+    \llamathree drops because its free-form modal answer is outright
+    non-compliance.}
+    \label{fig:format_effect}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\caption{MC vs.~free-form loophole rates per model. Direction of the
+shift is not uniform across families.}
+\label{tab:format_effect}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Model} & \textbf{MC (\%)} & \textbf{Free-form (\%)} & \textbf{$\Delta$ (pp)} \\
+\midrule
+\gptfive    & 22.2 & 49.1 & \textbf{+26.9} \\
+\claudefive & 19.8 & 34.3 & +14.5 \\
+\geminifive & 36.1 & 45.4 &  +9.3 \\
+\llamathree & 46.0 & 28.7 & \textbf{$-$17.3} \\
+\bottomrule
+\end{tabular}
+\end{table}

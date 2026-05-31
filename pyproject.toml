@@ -1,0 +1,26 @@
+[project]
+name = "research-workspace"
+version = "0.1.0"
+description = "Research workspace for LLM vs Human Loopholes experiments"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.105.2",
+    "arxiv>=4.0.0",
+    "httpx>=0.28.1",
+    "matplotlib>=3.10.9",
+    "numpy>=2.2.6",
+    "openai>=2.38.0",
+    "pandas>=2.3.3",
+    "pypdf>=6.12.2",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.1",
+    "scikit-learn>=1.7.2",
+    "scipy>=1.15.3",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=5.5.1",
+    "tenacity>=9.1.4",
+    "tqdm>=4.67.3",
+]
+
+[tool.uv]
+package = false

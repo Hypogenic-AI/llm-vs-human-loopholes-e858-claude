@@ -1,0 +1,148 @@
+{
+  "language_models_identify_ambiguities_exploit_loopholes": {
+    "paperId": "234eca1d2184d9f29c373ee29999f8b4667261b9",
+    "externalIds": {
+      "ArXiv": "2508.19546",
+      "DBLP": "journals/corr/abs-2508-19546",
+      "DOI": "10.48550/arXiv.2508.19546",
+      "CorpusId": 280918575
+    },
+    "title": "Language Models Identify Ambiguities and Exploit Loopholes",
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null
+    }
+  },
+  "comparing_evaluation_production_loophole_humans_llms": {
+    "paperId": "6f130cde30b91b5deaf5c57dc2b2b33c245ed79b",
+    "externalIds": {
+      "DBLP": "conf/emnlp/MurthyPBQU23",
+      "DOI": "10.18653/v1/2023.findings-emnlp.264",
+      "CorpusId": 266176316
+    },
+    "title": "Comparing the Evaluation and Production of Loophole Behavior in Humans and Large Language Models",
+    "openAccessPdf": {
+      "url": "https://aclanthology.org/2023.findings-emnlp.264.pdf",
+      "status": "HYBRID",
+      "license": "CCBY"
+    }
+  },
+  "ambivalence_by_design_loopholes": {
+    "paperId": "31fc5ddf91eba989e978d21c063ae2dc644f08f2",
+    "externalIds": {
+      "DOI": "10.1016/j.cognition.2024.105914",
+      "CorpusId": 271926131,
+      "PubMed": "39178715"
+    },
+    "title": "Ambivalence by design: A computational account of loopholes.",
+    "openAccessPdf": {
+      "url": "https://osf.io/6w38n/download",
+      "status": "GREEN",
+      "license": "CCBY"
+    }
+  },
+  "loopholes_window_value_alignment": {
+    "paperId": "d33786a34efb0429aabbb5a263bf9422e9351367",
+    "externalIds": {
+      "DBLP": "conf/cogsci/BridgersSU21",
+      "CorpusId": 264848847
+    },
+    "title": "Loopholes, a Window into Value Alignment and the Learning of Meaning",
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null
+    }
+  },
+  "winning_at_all_cost_specification_gaming": {
+    "paperId": "37bc5683a3d8c8cbd416f86b00fc688d0121472d",
+    "externalIds": {
+      "DBLP": "conf/acns/Malmqvist25",
+      "ArXiv": "2505.07846",
+      "DOI": "10.48550/arXiv.2505.07846",
+      "CorpusId": 278535266
+    },
+    "title": "Winning at All Cost: A Small Environment for Eliciting Specification Gaming Behaviors in Large Language Models",
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null
+    }
+  },
+  "artificial_or_artful_bend_rules_programming": {
+    "paperId": "9aa4aea695d7a40e88ed52d8d666180d6b5faf3f",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2512-21028",
+      "ArXiv": "2512.21028",
+      "DOI": "10.48550/arXiv.2512.21028",
+      "CorpusId": 284154246
+    },
+    "title": "Artificial or Just Artful? Do LLMs Bend the Rules in Programming?",
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null
+    }
+  },
+  "sycophancy_to_subterfuge_reward_tampering": {
+    "paperId": "8d5bc0b0ddca8740e4bec70231b7f0d12ded3d5d",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2406-10162",
+      "ArXiv": "2406.10162",
+      "DOI": "10.48550/arXiv.2406.10162",
+      "CorpusId": 270521305
+    },
+    "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null
+    }
+  },
+  "using_ai_alignment_theory_regulatory": {
+    "paperId": "1e104776d40622473eaff0537964ef8507de7814",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2410-19749",
+      "ArXiv": "2410.19749",
+      "DOI": "10.48550/arXiv.2410.19749",
+      "CorpusId": 273654299
+    },
+    "title": "Using AI Alignment Theory to understand the potential pitfalls of regulatory frameworks",
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null
+    }
+  },
+  "defining_characterizing_reward_hacking": {
+    "paperId": "004357dd9bbf3012c8fe0ccada4da401bf85dfff",
+    "externalIds": {
+      "ArXiv": "2209.13085",
+      "DBLP": "journals/corr/abs-2209-13085",
+      "DOI": "10.48550/arXiv.2209.13085",
+      "CorpusId": 252545256
+    },
+    "title": "Defining and Characterizing Reward Hacking",
+    "openAccessPdf": {
+      "url": "http://arxiv.org/pdf/2209.13085",
+      "status": "GREEN",
+      "license": null
+    }
+  },
+  "school_of_reward_hacks": {
+    "paperId": "99aadd954b13b27bfab9c3d4217a4620d0797023",
+    "externalIds": {
+      "ArXiv": "2508.17511",
+      "DBLP": "journals/corr/abs-2508-17511",
+      "DOI": "10.48550/arXiv.2508.17511",
+      "CorpusId": 280710246
+    },
+    "title": "School of Reward Hacks: Hacking harmless tasks generalizes to misaligned behavior in LLMs",
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null
+    }
+  }
+}
